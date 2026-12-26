@@ -11,6 +11,7 @@ Section: Applications
 Description: BookOrbit client for iOS 6 (upgraded skeuomorphic icon, in-app changelog, persistent Keychain & 4-inch full screen)
 Author: JuneSpark
 Name: SkeuOrbit
+Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.bookorbit6.png
 
 Package: org.junespark.koitoscrobbler6
 Version: 1.1.2
@@ -25,6 +26,7 @@ Section: Applications
 Description: Koito scrobbler with Settings, Spotify6 MediaRemote scrobbling, stock Music / RealMusic / Skeufin toggles, gold K icon & auto /apis/listenbrainz
 Author: JuneSpark
 Name: KoitoScrob
+Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 
 Package: org.junespark.realmusic
 Version: 1.0.4
@@ -39,6 +41,7 @@ Section: Applications
 Description: Drag-and-drop music player for iOS 6 (bypasses iTunes)
 Author: JuneSpark
 Name: RealMusic
+Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.realmusic.png
 
 Package: org.junespark.skeufin
 Version: 1.1.2
@@ -53,4 +56,4 @@ Section: Applications
 Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6
 Author: JuneSpark
 Name: Skeufin
-
+Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeufin.png
