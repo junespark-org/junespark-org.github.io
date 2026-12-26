@@ -1,42 +1,42 @@
 Package: org.junespark.bookorbit6
-Version: 1.0.2b
+Version: 1.0.3
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.bookorbit6_1.0.2b_iphoneos-arm.deb
-Size: 280216
-MD5sum: 8e2b6fbad4bce9773f0c71eceed57f95
-SHA1: dbab0c60b056ea07c23816f4c1a53e6a1e486ac7
-SHA256: 444536c67d103634f65fbf84934bba7f9f727b79e5ab005229320a4ec5b02729
+Filename: debs/org.junespark.bookorbit6_1.0.3_iphoneos-arm.deb
+Size: 922228
+MD5sum: f4b316f4517f7b8de9f19b8ca53c71d5
+SHA1: 809b592e88b611a1bb19751a37ab490e47b96761
+SHA256: 0d23ed678bb69a636948d618fa5e20d1a29d882ba0139d3352d00f18deabcc57
 Section: Applications
-Description: BookOrbit client for iOS 6 (rounded icon & About page)
+Description: BookOrbit client for iOS 6 (4-inch full screen, rounded icon & About page)
 Author: JuneSpark
 Name: SkeuOrbit
 
 Package: org.junespark.koitoscrobbler6
-Version: 1.0.4
+Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.koitoscrobbler6_1.0.4_iphoneos-arm.deb
-Size: 250350
-MD5sum: feaf31e6334be42f250b620910950f10
-SHA1: 70f6cb19b52706c86b7bdca3ff3940842ab12bec
-SHA256: 0565d38135cfbc82f4189cb2407443a3d991541c13a9019b4513133a8d1a27b3
+Filename: debs/org.junespark.koitoscrobbler6_1.0.5_iphoneos-arm.deb
+Size: 984782
+MD5sum: dd5b3cd9c62ba12ec7c12e98488259b0
+SHA1: a512dbc2167086fa31cd033b3decc3497507f16d
+SHA256: 263b2cbc1f52817658348583f1b64357d7b2280c818316d824d596824ed9cc47
 Section: Applications
-Description: Koito scrobbler for stock iOS 6 Music.app (gold theme, rounded icon & About page)
+Description: Koito scrobbler for stock iOS 6 Music.app (4-inch full screen, gold theme, rounded icon & About page)
 Author: JuneSpark
 Name: KoitoScrob
 
 Package: org.junespark.skeufin
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.0.1_iphoneos-arm.deb
-Size: 273088
-MD5sum: bd8ec7c37e7a4b7a1027d97a9879e118
-SHA1: ba8a2688a0898ae639e60668a201d31bc22ed3ab
-SHA256: fde727785ece2b3ca65a5dd32a6fff21cedd8488fad0b50791ceabf007c2bec3
+Filename: debs/org.junespark.skeufin_1.0.2_iphoneos-arm.deb
+Size: 1176546
+MD5sum: 19394824455aba44703ed252bb79b32e
+SHA1: 8684c75fd8e743bdd83e250b310f88a47a72ecc8
+SHA256: ba7ac49a488d742014b5587823fb8e1651b2b330c576c493a8f927928370bdc7
 Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (Jellyfin theme, rounded icon & About page)
+Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (4-inch full screen, Jellyfin theme, rounded icon & About page)
 Author: JuneSpark
 Name: Skeufin
 
