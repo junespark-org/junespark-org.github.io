@@ -57,3 +57,17 @@ Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (offline dow
 Author: JuneSpark
 Name: Skeufin
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeufin.png
+
+Package: org.junespark.skeuphone
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/org.junespark.skeuphone_1.0.0_iphoneos-arm.deb
+Size: 96522
+MD5sum: d916bb97135c59b933809d99e4b8cdff
+SHA1: 3257363b949c2f6176854c08ca46b23ea06e5f53
+SHA256: 7562d1a375a74ba8bf4c2a44d87903eb3ca7f32d293586c0985adfaa62125b10
+Section: Applications
+Description: Standalone SIP/RTP dialer for iOS 6
+Author: JuneSpark
+Name: SkeuPhone
