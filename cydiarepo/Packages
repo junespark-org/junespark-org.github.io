@@ -28,17 +28,17 @@ Author: JuneSpark
 Name: KoitoScrob
 
 Package: org.junespark.lazymusicc
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 6.0)
-Filename: debs/org.junespark.lazymusicc_1.0.0_iphoneos-arm.deb
-Size: 31912
-MD5sum: e0007807d224fd760af619beb3a49dd0
-SHA1: 8bc81c34372063a3f66f8abde4cfd83f3653f689
-SHA256: 44b2bce6d4df82795ff9519a53b1caac0ee4d7bf22adc731d719b2d66627be0b
+Filename: debs/org.junespark.lazymusicc_1.0.1_iphoneos-arm.deb
+Size: 40680
+MD5sum: 3029924497ac9544d6a59d2e16658d11
+SHA1: e3c147539ee72460c5acc5fe19434c22d028d572
+SHA256: 478a088b4178ef31340e50c2ecc54ea8ed62ca33a78c6874a9ebdd85b30603ac
 Section: Tweaks
-Description: Notification Center media pause/next widget for stock Music, Skeufin, and RealMusic
+Description: iOS 6 Notification Center widget with Flashlight, Prev, Play/Pause, and Next controls
 Author: JuneSpark
 Name: LazyMusiCC
 
@@ -72,14 +72,14 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.1.5
+Version: 1.1.6
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.1.5_iphoneos-arm.deb
-Size: 516270
-MD5sum: 9d28b99a4bb87c3b291a84223819d78c
-SHA1: 14ecce5359dad0e3815e513be25e3a4b84abe3d6
-SHA256: 7d0206eb5d9427665e089fa922eb3a185836d43d37e2ec528feea887137bf70b
+Filename: debs/org.junespark.skeufin_1.1.6_iphoneos-arm.deb
+Size: 514484
+MD5sum: 42007136b630d4482a675035b6acb7df
+SHA1: ba8fde066c9fb9c266001a939930d498962e64ab
+SHA256: 557cb66676a48d3ea11a60193afb37ac9e0164ed3211af08fcfd91e6492dd52a
 Section: Applications
 Description: Jellyfin & Navidrome client for iOS 6
 Author: JuneSpark
