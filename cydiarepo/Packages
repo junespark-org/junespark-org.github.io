@@ -1,14 +1,14 @@
 Package: org.junespark.bookorbit6
-Version: 1.0.5
+Version: 1.0.6
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.bookorbit6_1.0.5_iphoneos-arm.deb
-Size: 470570
-MD5sum: 9a6b23b7f14562d95fefec43f7e053a2
-SHA1: 52be6a4c37a8acff1d197db706f6ec8aa86d3bea
-SHA256: 0c0809ef8cdb0505c0e6ed391225f3262b96a3f044dc0ec9035ee1ce98da301e
+Filename: debs/org.junespark.bookorbit6_1.0.6_iphoneos-arm.deb
+Size: 480116
+MD5sum: ddb75ca5b7197b830fefd0cade4824a0
+SHA1: 081a465331f6638d2727685c0d320d237e84d349
+SHA256: e06ca3ef434a9d12f668358027e8cd6df36c1c6a9e6a2a407bcb4fecc506b80a
 Section: Applications
-Description: BookOrbit client for iOS 6 (upgraded skeuomorphic icon, in-app changelog, persistent Keychain & 4-inch full screen)
+Description: BookOrbit client for iOS 6 (independent from/to server sync toggles)
 Author: JuneSpark
 Name: SkeuOrbit
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.bookorbit6.png
