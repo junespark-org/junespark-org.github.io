@@ -26,31 +26,31 @@ Description: Koito scrobbler with Settings, Spotify6 MediaRemote scrobbling, sto
 Author: JuneSpark
 Name: KoitoScrob
 
-Package: org.junespark.skeufin
-Version: 1.1.1
-Architecture: iphoneos-arm
-Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.1.1_iphoneos-arm.deb
-Size: 441240
-MD5sum: ad4e039ae8f834523d6933f37067e1f3
-SHA1: 8df1d0280e9942e7c86333b681bd3e47254cc6f6
-SHA256: 0c5e69e12adab84c926b5bb5ccbb76916b4516313e2f255685a63010753313bd
-Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (real device name, lock screen controls, Queue Manager, long-press Play Next/Last & server Add to Playlist)
-Author: JuneSpark
-Name: Skeufin
-
 Package: org.junespark.realmusic
-Version: 1.0.3
+Version: 1.0.4
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.realmusic_1.0.3_iphoneos-arm.deb
-Size: 482388
-MD5sum: 802d40696d7759ab3862ac2962ca1d5d
-SHA1: 74083aa62d3eeb6bcdb3d3957436f4e0601ad42e
-SHA256: 7ad2da87438c478ff9b31efeb9461958d8094eae170e7c0f16e06ed03cd26641
+Filename: debs/org.junespark.realmusic_1.0.4_iphoneos-arm.deb
+Size: 483354
+MD5sum: 54e2c825e7f42be809b8b0ff32727119
+SHA1: f1142236c33a519885e160799b5506df4ea84d1b
+SHA256: d18af05f4ec76efc76ea629a857b18278642f5d2dedbb95cf2b256650aea24c9
 Section: Applications
-Description: Drag-and-drop music player for iOS 6 bypassing iTunes (RealMusic now-playing sync to KoitoScrob, Wi-Fi Drop port default 23553, icons, Unlicense & playlists)
+Description: Drag-and-drop music player for iOS 6 (bypasses iTunes)
 Author: JuneSpark
 Name: RealMusic
+
+Package: org.junespark.skeufin
+Version: 1.1.2
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/org.junespark.skeufin_1.1.2_iphoneos-arm.deb
+Size: 442032
+MD5sum: 1db62cb3cf1cf12b867eef62274a573f
+SHA1: cecc7da1c33ea7bfa3c50eb34629b0a518a0a96d
+SHA256: 2b4f9810d039d2f13a57bf109454a54eb69a15c5182ea376746e18ce7e44be24
+Section: Applications
+Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6
+Author: JuneSpark
+Name: Skeufin
 
