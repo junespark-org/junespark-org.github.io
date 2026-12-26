@@ -63,15 +63,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 Name: KoitoScrob
 
 Package: org.junespark.realmusic
-Version: 1.0.4-2
+Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.realmusic_1.0.4-2_iphoneos-arm.deb
-Size: 385002
-MD5sum: b669ea23285566c2ac798a327dea31a7
-SHA1: 2f7beaeddda43a77d4715b36436b88d9d143434c
-SHA256: 5785a7973d7727959034ad911a9b41d8aaea8b5b6c3a4e020a5a9eec00ab0dd3
+Filename: debs/org.junespark.realmusic_1.0.5_iphoneos-arm.deb
+Size: 387272
+MD5sum: d1db8a6820f2da7f57139785dd62327a
+SHA1: e08f290bd81530162a04d8315a57d60ecddccaa9
+SHA256: db38f2b057038078f9b3ae025afb661f12079487ee4b41b0e387422ddcd1b90d
 Section: Applications
 Description: Drag-and-drop music player for iOS 10/15 arm64
 Author: JuneSpark
@@ -79,15 +79,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.realmusic.png
 Name: RealMusic
 
 Package: org.junespark.skdialer
-Version: 1.0.6-2
+Version: 1.0.7
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.skdialer_1.0.6-2_iphoneos-arm.deb
-Size: 223926
-MD5sum: 80a6e4c378657a06dcaf862c8593aa5b
-SHA1: f0c79b347fe2bd93d44c002ed4b783672720cc38
-SHA256: bc22941b588518f70eeb01c297e655c88af8f9bf9df8ccf51245aba617b80848
+Filename: debs/org.junespark.skdialer_1.0.7_iphoneos-arm.deb
+Size: 226670
+MD5sum: aedd4ca5effa8859d975055f9ce5af59
+SHA1: ffb0d7a3e306cc30faa21825ae2cead84b6ee27c
+SHA256: 8f7e41cb3ed5445c4fa396ef180dd8f7f1c5da37f9d8cb54907b30978f033260
 Section: Applications
 Description: Elegant SIP VoIP dialer for iOS 10/15 arm64
 Author: JuneSpark
