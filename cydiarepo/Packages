@@ -1,12 +1,12 @@
 Package: org.junespark.bookorbit6
-Version: 1.0.8
+Version: 1.0.9
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.bookorbit6_1.0.8_iphoneos-arm.deb
-Size: 495850
-MD5sum: 8c9cf06a79c50e7b7fd37a4aafdf5e33
-SHA1: 8608179a6887a1ac9c44295af82d5de8d1d8761d
-SHA256: 12e480bc017121526cccce8e440294e31ed819036a35b17f2174c207f56588e4
+Filename: debs/org.junespark.bookorbit6_1.0.9_iphoneos-arm.deb
+Size: 495966
+MD5sum: 61c635ce29071f1ec6b1196ccae6a9e3
+SHA1: 0aebe47c87e62da5bb20cf29d6e8fae01a8d2dea
+SHA256: 7720fa98f4d027bc5e411a7bc87c37b1d5e1454e6b38202a7b2cdd3a1268091a
 Section: Applications
 Description: BookOrbit client for iOS 6 (Sync Settings, Google Fonts import)
 Author: JuneSpark
