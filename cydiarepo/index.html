@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JuneSpark Cydia Repo</title>
+  <style>
+    body { font-family: -apple-system, 'Helvetica Neue', sans-serif; background: #092c4c; color: #eef4fa; max-width: 640px; margin: 36px auto; padding: 0 20px; }
+    .card { background: #0c3357; border: 1px solid #1e4f7a; border-radius: 12px; padding: 28px 22px; text-align: center; }
+    h1 { margin: 0 0 8px; }
+    p { color: #b8cfe5; font-size: 15px; line-height: 1.5; }
+    code { background: #061d33; padding: 3px 8px; border-radius: 6px; color: #fff; }
+    a.btn { display: inline-block; margin-top: 12px; padding: 11px 22px; background: #1a5892; border: 1px solid #5f96cd; color: #fff; text-decoration: none; font-weight: bold; border-radius: 8px; }
+    .apps { margin-top: 22px; text-align: left; border-top: 1px solid #1e4f7a; padding-top: 16px; }
+    .app { display: flex; align-items: center; gap: 14px; padding: 10px 8px; border-bottom: 1px solid rgba(30,79,122,0.5); }
+    .app:last-child { border-bottom: none; }
+    .app img { width: 48px; height: 48px; border-radius: 9px; flex-shrink: 0; }
+    .app-name { font-weight: bold; font-size: 15px; color: #fff; }
+    .app-ver { font-weight: normal; font-size: 13px; color: #8cb4da; margin-left: 6px; }
+    .app-desc { font-size: 13px; color: #b8cfe5; margin-top: 2px; line-height: 1.35; }
+    .mirrors { margin-top: 16px; font-size: 12px; color: #8cb4da; }
+    .mirrors code { font-size: 11px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>JuneSpark Cydia Repo</h1>
+    <p>Add this source in Cydia to install and update legacy iOS 6 apps and tweaks:</p>
+    <p><code>https://junespark-org.github.io/cydiarepo/</code></p>
+    <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://junespark-org.github.io/cydiarepo/">Add to Cydia</a>
+
+    <div class="apps">
+      <div class="app">
+        <img src="icons/org.junespark.bookorbit6.png" alt="SkeuOrbit">
+        <div>
+          <div class="app-name">SkeuOrbit<span class="app-ver">v1.1.0</span></div>
+          <div class="app-desc">BookOrbit client for iOS 6 with EPUB CFI &amp; byte-weighted progress sync and Google Fonts.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.koitoscrobbler6.png" alt="KoitoScrob">
+        <div>
+          <div class="app-name">KoitoScrob<span class="app-ver">v1.1.2</span></div>
+          <div class="app-desc">Koito scrobbler for iOS 6 with Settings, Spotify6 MediaRemote scrobbling, Music / RealMusic / Skeufin toggles, and auto <code>/apis/listenbrainz</code>.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.realmusic.png" alt="RealMusic">
+        <div>
+          <div class="app-name">RealMusic<span class="app-ver">v1.0.4</span></div>
+          <div class="app-desc">Drag-and-drop music player for iOS 6 that bypasses iTunes (Wi-Fi Drop &amp; KoitoScrob sync).</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.skeufin.png" alt="Skeufin">
+        <div>
+          <div class="app-name">Skeufin<span class="app-ver">v1.1.4</span></div>
+          <div class="app-desc">Pure Objective-C Jellyfin &amp; Navidrome client for iOS 6 with offline downloads, queue management, and transcoding.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.skeuphone.png" alt="SkeuPhone">
+        <div>
+          <div class="app-name">SkeuPhone<span class="app-ver">v1.0.3</span></div>
+          <div class="app-desc">Standalone SIP/RTP dialer for iOS 6 (4-inch iPhone 5 support, Contacts, Recents). Being updated to SkDialer.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mirrors">
+      Mirrors: <code>http://junespark.nya.pub/cydiarepo/</code> &middot; <code>https://junespark-org.github.io/cydiarepo/</code>
+    </div>
+  </div>
+</body>
+</html>

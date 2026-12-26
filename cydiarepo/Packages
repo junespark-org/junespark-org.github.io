@@ -28,6 +28,21 @@ Author: JuneSpark
 Name: KoitoScrob
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 
+Package: org.junespark.lazymusicc
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 6.0)
+Filename: debs/org.junespark.lazymusicc_1.0.0_iphoneos-arm.deb
+Size: 31912
+MD5sum: e0007807d224fd760af619beb3a49dd0
+SHA1: 8bc81c34372063a3f66f8abde4cfd83f3653f689
+SHA256: 44b2bce6d4df82795ff9519a53b1caac0ee4d7bf22adc731d719b2d66627be0b
+Section: Tweaks
+Description: Notification Center media pause/next widget for stock Music, Skeufin, and RealMusic
+Author: JuneSpark
+Name: LazyMusiCC
+
 Package: org.junespark.realmusic
 Version: 1.0.4
 Architecture: iphoneos-arm
@@ -43,6 +58,21 @@ Author: JuneSpark
 Name: RealMusic
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.realmusic.png
 
+Package: org.junespark.skdialer
+Version: 1.0.4
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/org.junespark.skdialer_1.0.4_iphoneos-arm.deb
+Size: 285174
+MD5sum: e108a21393039ceebc40d8a0458b61a4
+SHA1: 5fd85aff924cc31140bc5cd7dbd771550dd31cb4
+SHA256: 2070201cbb9fe34025814875f005105957b46da054c0a0e875a0b1c8bcce5f1e
+Section: Applications
+Description: Open-source SIP/RTP dialer for iOS 6 (Contacts, Recents, 4-inch support)
+Author: JuneSpark
+Name: SkDialer
+Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skdialer.png
+
 Package: org.junespark.skeufin
 Version: 1.1.4
 Architecture: iphoneos-arm
@@ -57,18 +87,3 @@ Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (offline dow
 Author: JuneSpark
 Name: Skeufin
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeufin.png
-
-Package: org.junespark.skeuphone
-Version: 1.0.3
-Architecture: iphoneos-arm
-Maintainer: JuneSpark
-Filename: debs/org.junespark.skeuphone_1.0.3_iphoneos-arm.deb
-Size: 278622
-MD5sum: f8189048f798f5f3c5af31da5c04e6d0
-SHA1: d7fcb3da1828c984b90b438058577f1488fb5538
-SHA256: b644ae0558a6b387a659d40f5836fdd0a60326b484794d9e52c32a982e21c8ba
-Section: Applications
-Description: Standalone SIP/RTP dialer for iOS 6 (4-inch iPhone 5 support, Contacts, Recents)
-Author: JuneSpark
-Name: SkeuPhone
-Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeuphone.png
