@@ -10,8 +10,8 @@ SHA256: 863696e7d39b456614478dfe3083316090ad37ab401f1bac149e637fc7dc74dd
 Section: Applications
 Description: BookOrbit client for iOS 6 (EPUB CFI & byte-weighted sync, Google Fonts)
 Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
 Name: SkeuOrbit
-Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.bookorbit6.png
 
 Package: org.junespark.koitoscrobbler6
 Version: 1.1.2
@@ -26,7 +26,6 @@ Section: Applications
 Description: Koito scrobbler with Settings, Spotify6 MediaRemote scrobbling, stock Music / RealMusic / Skeufin toggles, gold K icon & auto /apis/listenbrainz
 Author: JuneSpark
 Name: KoitoScrob
-Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 
 Package: org.junespark.lazymusicc
 Version: 1.0.0
@@ -56,7 +55,6 @@ Section: Applications
 Description: Drag-and-drop music player for iOS 6 (bypasses iTunes)
 Author: JuneSpark
 Name: RealMusic
-Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.realmusic.png
 
 Package: org.junespark.skdialer
 Version: 1.0.4
@@ -70,20 +68,21 @@ SHA256: 2070201cbb9fe34025814875f005105957b46da054c0a0e875a0b1c8bcce5f1e
 Section: Applications
 Description: Open-source SIP/RTP dialer for iOS 6 (Contacts, Recents, 4-inch support)
 Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
-Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skdialer.png
 
 Package: org.junespark.skeufin
-Version: 1.1.4
+Version: 1.1.5
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.1.4_iphoneos-arm.deb
-Size: 498000
-MD5sum: 71e879a359c7dd7fee1b6b9b8d3aec43
-SHA1: eaebfb42111c8824086857eb72f9aa3640c3a133
-SHA256: 1a8fe1cfa3a634774509a3a5c7d62ebf73290284e6c4b8c5113a654a43672cec
+Filename: debs/org.junespark.skeufin_1.1.5_iphoneos-arm.deb
+Size: 516270
+MD5sum: 9d28b99a4bb87c3b291a84223819d78c
+SHA1: 14ecce5359dad0e3815e513be25e3a4b84abe3d6
+SHA256: 7d0206eb5d9427665e089fa922eb3a185836d43d37e2ec528feea887137bf70b
 Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (offline downloads & transcoding)
+Description: Jellyfin & Navidrome client for iOS 6
 Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
 Name: Skeufin
-Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeufin.png
+
