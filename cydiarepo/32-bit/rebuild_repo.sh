@@ -4,4 +4,30 @@ cd "$(dirname "$0")"
 dpkg-scanpackages -m debs /dev/null > Packages
 bzip2 -f -k Packages
 gzip -f -k Packages
-echo "Rebuilt Packages, Packages.bz2, and Packages.gz in $(pwd)"
+
+DATE_STR="$(LC_ALL=C date -Ru)"
+{
+  echo "Origin: JuneSpark (32-bit)"
+  echo "Label: JuneSpark 32-bit"
+  echo "Suite: stable"
+  echo "Version: 1.0"
+  echo "Codename: junespark32"
+  echo "Architectures: iphoneos-arm"
+  echo "Components: main"
+  echo "Description: JuneSpark 32-bit (armv7/armv7s) Cydia Repository for iOS 6"
+  echo "Date: $DATE_STR"
+  echo "MD5Sum:"
+  for f in Packages Packages.bz2 Packages.gz; do
+    printf " %s %16d %s\n" "$(md5sum "$f" | awk '{print $1}')" "$(stat -c%s "$f")" "$f"
+  done
+  echo "SHA1:"
+  for f in Packages Packages.bz2 Packages.gz; do
+    printf " %s %16d %s\n" "$(sha1sum "$f" | awk '{print $1}')" "$(stat -c%s "$f")" "$f"
+  done
+  echo "SHA256:"
+  for f in Packages Packages.bz2 Packages.gz; do
+    printf " %s %16d %s\n" "$(sha256sum "$f" | awk '{print $1}')" "$(stat -c%s "$f")" "$f"
+  done
+} > Release
+
+echo "Rebuilt Packages, Packages.bz2, Packages.gz, and Release (Sileo/APT2 hashes) in $(pwd)"

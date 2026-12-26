@@ -1,0 +1,112 @@
+Package: org.junespark.bookorbit6
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: firmware (>= 15.0)
+Filename: debs/org.junespark.bookorbit6_1.1.0_iphoneos-arm64.deb
+Size: 393088
+MD5sum: 4381f3137833df568f2cb01cbccdaf9f
+SHA1: 9a8c1bf8f85b462b6b55c96c53f6b7d9c51fc1a9
+SHA256: 0f9de5602ff515a976ce257c6a51de09dea489ed001a75783195b9880147ee64
+Section: Applications
+Description: BookOrbit client for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
+Name: SkeuOrbit
+
+Package: org.junespark.junefind
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: firmware (>= 15.0)
+Filename: debs/org.junespark.junefind_1.0.0_iphoneos-arm64.deb
+Size: 29438
+MD5sum: 6527053fe36e43a07b05e7232a4703d2
+SHA1: 4fc46212c17603630624ef9d7bdb9444093bec6b
+SHA256: 747854af0ddc48537191fbfd89e62f58d9fe2846b0e6254d0aaaccb24b859364
+Section: Applications
+Description: Self-hosted Find My client for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
+Name: JuneFind
+
+Package: org.junespark.junepass
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
+Filename: debs/org.junespark.junepass_1.2.0_iphoneos-arm64.deb
+Size: 155922
+MD5sum: 4a03d4faa2e6428b5d8ff28633c36cd3
+SHA1: cd8fb06b71aa4d122b77321cb6ca7bb5de1ef3c7
+SHA256: 78145f672ea03269cc126457dd90627a59c30242026e28421ed647a155b33995
+Section: Tweaks
+Description: KeePass (.kdb & .kdbx v3.x) vault app and autofill tweak for rootless iOS 15+ (Dopamine /var/jb, arm64).
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
+Name: JunePass
+
+Package: org.junespark.koitoscrobbler6
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: firmware (>= 15.0)
+Filename: debs/org.junespark.koitoscrobbler6_1.1.2_iphoneos-arm64.deb
+Size: 426368
+MD5sum: fc506ea8ca2a6269ec17433ecd03d4fa
+SHA1: 3f7ff63d622ebce8a549a6fa14469e938dd82375
+SHA256: 9f576527cba5f234ba1ce163812ee689ab420e0c0f251e800ccc7fad57f79029
+Section: Applications
+Description: Koito scrobbler for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
+Name: KoitoScrob
+
+Package: org.junespark.realmusic
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: firmware (>= 15.0)
+Filename: debs/org.junespark.realmusic_1.0.4_iphoneos-arm64.deb
+Size: 385202
+MD5sum: 2b2d5a11ee4ea4b4fbcc73e352654f35
+SHA1: cd2c4da65dcaec8dfadce1ca28e7e48f4be1e70c
+SHA256: 46daf32454aa7a86300974cf6d86905c5ef9c4749538753b39193d415aef554d
+Section: Applications
+Description: Drag-and-drop music player for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.realmusic.png
+Name: RealMusic
+
+Package: org.junespark.skdialer
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: firmware (>= 15.0)
+Filename: debs/org.junespark.skdialer_1.0.6_iphoneos-arm64.deb
+Size: 224200
+MD5sum: 611616056cde3596b1abc493448eb8ce
+SHA1: d7a4a07c4aafe4d6917e88639f1ad1e5f450d2ef
+SHA256: 31a610df7b51162a279d73f973634758deeb2301aaf163f139f31b0d58e7ff06
+Section: Applications
+Description: Elegant SIP VoIP dialer for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
+Name: SkDialer
+
+Package: org.junespark.skeufin
+Version: 1.1.8
+Architecture: iphoneos-arm64
+Maintainer: JuneSpark
+Depends: firmware (>= 15.0)
+Filename: debs/org.junespark.skeufin_1.1.8_iphoneos-arm64.deb
+Size: 382848
+MD5sum: cf787f89d6c17b904efde3cf2da52f9e
+SHA1: 835e091557c8757aa8ab504e0113393fad0ce490
+SHA256: 6bcf84b80192c61cb9f4d0a38c17d56aeb83b38db8ae74a16008a4f583cc02f7
+Section: Applications
+Description: Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
+Name: Skeufin
+
