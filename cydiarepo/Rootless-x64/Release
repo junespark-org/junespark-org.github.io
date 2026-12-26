@@ -6,16 +6,16 @@ Codename: junespark-rootless
 Architectures: iphoneos-arm64
 Components: main
 Description: JuneSpark rootless 64-bit (iphoneos-arm64, /var/jb) Sileo Repository for Dopamine iOS 15+
-Date: Sat, 26 Dec 2026 23:04:56 +0000
+Date: Sat, 26 Dec 2026 23:10:15 +0000
 MD5Sum:
- ac00ea2d1d2a681ae18786b925bec4e6             4117 Packages
- 7188388eb53d63d9312f5aa19e32b71a             1465 Packages.bz2
- fd223de0f81054ac1e9ba9cfc4f78b81             1350 Packages.gz
+ 3a9dc8b3948491174b55f92f925191b3             4117 Packages
+ d99458964b4f98125739709dbbe2461a             1466 Packages.bz2
+ d01f6b0fb47d7e23c161c5502ffd62c1             1350 Packages.gz
 SHA1:
- 185e5fc7b9b687d40eac4f189ca3874ab6eec302             4117 Packages
- bb102b1ec65e9884f3420f3c15f5d4e768ac4880             1465 Packages.bz2
- 4cf957404b445ddb864f1e89344e659335118ca2             1350 Packages.gz
+ 319542b019ed157a16b76762d256badc5461daf2             4117 Packages
+ efc93c03c5bea3bfcf3e9a5b28d6d0e452e35976             1466 Packages.bz2
+ dbc0fe36b09f885dba2eccc4e4a2fc44601e4636             1350 Packages.gz
 SHA256:
- fdabc0ff1d082cd0dcc767900550467588c99122c43f54159313f497c63da473             4117 Packages
- b7ace8dc9e7dba07e133ca9dfc9d11f37329df4b4de408d596519f39cb411b76             1465 Packages.bz2
- dcd94f2d566e56c0aaca3bb45b1a3584b294d8c28458cdd63ebaa470c153fa13             1350 Packages.gz
+ 84fbf13e7ef7f0d133a1fe5e499263e7408e438bc8b93ae0a4a5390458821c1b             4117 Packages
+ 34f1d3699f44faee47b5be7b8cfc24cad7ad8759f72d515edc2647f76556701e             1466 Packages.bz2
+ 3ef6ca58aae8a92b52042ca4251b5381c8ac4e75059e724a9b624ba98a93cdf0             1350 Packages.gz

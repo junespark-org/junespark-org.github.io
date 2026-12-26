@@ -95,15 +95,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.1.8-R
+Version: 1.1.9-R
 Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
-Filename: debs/org.junespark.skeufin_1.1.8-R_iphoneos-arm64.deb
-Size: 382786
-MD5sum: 3f20284b25fab53307f5a138edd03643
-SHA1: b2cb32121a39c3ea26aec11633c666f51b0d8eb3
-SHA256: f3d72d554a106ac75bd0c8809a62f47df2bbf4be974cb95cbfe2d60a9a4c01cc
+Filename: debs/org.junespark.skeufin_1.1.9-R_iphoneos-arm64.deb
+Size: 385076
+MD5sum: ae6a6085d9f335b031665dcd562a606c
+SHA1: fc4909f320179865e91722758d63a85be68df9fd
+SHA256: 3141e48e727f7c546e652667a64a99fbdc14b116ea67462c5072045542b9fd90
 Section: Applications
 Description: Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
