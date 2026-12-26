@@ -1,0 +1,112 @@
+Package: org.junespark.bookorbit6
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
+Filename: debs/org.junespark.bookorbit6_1.1.0_iphoneos-arm.deb
+Size: 392928
+MD5sum: edd817f73550e83494332a716cf31098
+SHA1: 5c0f3f4e8e5b6eebc052b6d372df8793193521af
+SHA256: aba30f3f4c1a4b07af8dcc4b1365cc2e7b34b59ddba3f3672e621b9a3ea56934
+Section: Applications
+Description: BookOrbit client for iOS 10/15 arm64 (EPUB CFI & byte-weighted sync, Google Fonts)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
+Name: SkeuOrbit
+
+Package: org.junespark.junefind
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
+Filename: debs/org.junespark.junefind_1.0.0_iphoneos-arm.deb
+Size: 29282
+MD5sum: e1896057f2988b9e0c0c61853896e29f
+SHA1: 8853a3e4af1788e028502844f234bd7263182a5c
+SHA256: c28df04f3060f28cf7af94cde6eb890b51684dcfeb9767c2028c32e074bbe234
+Section: Applications
+Description: Self-hosted Find My client for iOS 10/15 arm64 (HMAC-SHA256, zero hardcoded credentials)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
+Name: JuneFind
+
+Package: org.junespark.junepass
+Version: 1.2.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: mobilesubstrate, firmware (>= 10.0)
+Filename: debs/org.junespark.junepass_1.2.0_iphoneos-arm.deb
+Size: 155784
+MD5sum: 310934b351d175748e4429758966e6fa
+SHA1: fb706ccf165e217d4b133948ec3938f6d4eb1d1c
+SHA256: ec6f7094481bb7248aa8fcc41faa19def51f02da819b566dff89f21f7de69b64
+Section: Tweaks
+Description: KeePass (.kdb & .kdbx v3.x) vault app and autofill tweak for iOS 10/15 arm64 (PBKDF2 passcode gate, AES-256-CBC, Salsa20, zlib, auto-lock).
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
+Name: JunePass
+
+Package: org.junespark.koitoscrobbler6
+Version: 1.1.2
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
+Filename: debs/org.junespark.koitoscrobbler6_1.1.2_iphoneos-arm.deb
+Size: 426172
+MD5sum: 0c8bcc84050321f09021237252597825
+SHA1: 5733001bdff5e51226fc148904101eaba3450061
+SHA256: 17b3f039a942fea2d5152545fa8cd83645559b5c7065a3cb28e0d64659f9e444
+Section: Applications
+Description: Koito scrobbler for iOS 10/15 arm64 with Settings, MediaRemote scrobbling, and auto /apis/listenbrainz
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
+Name: KoitoScrob
+
+Package: org.junespark.realmusic
+Version: 1.0.4
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
+Filename: debs/org.junespark.realmusic_1.0.4_iphoneos-arm.deb
+Size: 385030
+MD5sum: 8e92035955279255426640ccd89bb1b6
+SHA1: 346705c7efdd49ae655e0e4fdd687a6eeaac79c6
+SHA256: 9cecdd8a4f52dfb5f7e2b2f0fcfbaed9e01c2ae80c330bb22978ad73c7235dc5
+Section: Applications
+Description: Drag-and-drop music player for iOS 10/15 arm64 (bypasses iTunes)
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.realmusic.png
+Name: RealMusic
+
+Package: org.junespark.skdialer
+Version: 1.0.6
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
+Filename: debs/org.junespark.skdialer_1.0.6_iphoneos-arm.deb
+Size: 223998
+MD5sum: 040040d2d27ea566152a699fde4deb3f
+SHA1: b08bed35a70f83c8aa2ebc56823f2b0d5fdd71c0
+SHA256: a93e3a6767fb17aa056ea212b09a5349cc83458d7d3fb9804381e0c38c9e5d21
+Section: Applications
+Description: Elegant SIP VoIP dialer for iOS 10/15 arm64
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
+Name: SkDialer
+
+Package: org.junespark.skeufin
+Version: 1.1.8
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
+Filename: debs/org.junespark.skeufin_1.1.8_iphoneos-arm.deb
+Size: 382632
+MD5sum: 68b3dac98c44cd72226d0a4226976aed
+SHA1: 39f65ec758001256ab65cc43790ee291f36aa48c
+SHA256: 03588fbac16518b1e1433e47439c3a24139d4ae377586ee3a171cca73b79ad3e
+Section: Applications
+Description: Jellyfin & Navidrome client for iOS 10/15 arm64
+Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
+Name: Skeufin
+

@@ -1,0 +1,8 @@
+Origin: JuneSpark (32-bit)
+Label: JuneSpark 32-bit
+Suite: stable
+Version: 1.0
+Codename: junespark32
+Architectures: iphoneos-arm
+Components: main
+Description: JuneSpark 32-bit (armv7/armv7s) Cydia Repository for iOS 6

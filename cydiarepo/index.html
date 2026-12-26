@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JuneSpark Github Repo</title>
   <style>
-    body { font-family: -apple-system, 'Helvetica Neue', sans-serif; background: #092c4c; color: #eef4fa; max-width: 640px; margin: 36px auto; padding: 0 20px; }
+    body { font-family: -apple-system, 'Helvetica Neue', sans-serif; background: #092c4c; color: #eef4fa; max-width: 680px; margin: 36px auto; padding: 0 20px; }
     .card { background: #0c3357; border: 1px solid #1e4f7a; border-radius: 12px; padding: 28px 22px; text-align: center; }
     h1 { margin: 0 0 8px; }
-    p { color: #b8cfe5; font-size: 15px; line-height: 1.5; }
-    code { background: #061d33; padding: 3px 8px; border-radius: 6px; color: #fff; }
-    a.btn { display: inline-block; margin-top: 12px; padding: 11px 22px; background: #1a5892; border: 1px solid #5f96cd; color: #fff; text-decoration: none; font-weight: bold; border-radius: 8px; }
-    .apps { margin-top: 22px; text-align: left; border-top: 1px solid #1e4f7a; padding-top: 16px; }
+    h2 { margin: 22px 0 6px; font-size: 16px; color: #ffd873; text-align: left; border-top: 1px solid #1e4f7a; padding-top: 16px; }
+    p { color: #b8cfe5; font-size: 14px; line-height: 1.5; }
+    code { background: #061d33; padding: 3px 8px; border-radius: 6px; color: #fff; font-size: 12px; }
+    .repo-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; margin: 10px 0 4px; }
+    a.btn { display: inline-block; padding: 8px 14px; background: #1a5892; border: 1px solid #5f96cd; color: #fff; text-decoration: none; font-weight: bold; font-size: 13px; border-radius: 8px; }
+    a.btn.alt { background: #185c42; border-color: #4aa883; }
+    .section-note { text-align: left; font-size: 12px; color: #8cb4da; margin: 0 0 8px; }
+    .apps { text-align: left; }
     .app { display: flex; align-items: center; gap: 14px; padding: 10px 8px; border-bottom: 1px solid rgba(30,79,122,0.5); }
     .app:last-child { border-bottom: none; }
     .app img { width: 48px; height: 48px; border-radius: 9px; flex-shrink: 0; }
@@ -19,17 +23,27 @@
     .app-name { font-weight: bold; font-size: 15px; color: #fff; }
     .app-ver { font-weight: normal; font-size: 13px; color: #8cb4da; margin-left: 6px; }
     .app-desc { font-size: 13px; color: #b8cfe5; margin-top: 2px; line-height: 1.35; }
-    .mirrors { margin-top: 16px; font-size: 12px; color: #8cb4da; }
+    .mirrors { margin-top: 18px; font-size: 12px; color: #8cb4da; border-top: 1px solid #1e4f7a; padding-top: 12px; }
     .mirrors code { font-size: 11px; }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>JuneSpark Github Repo</h1>
-    <p>Add this source in Cydia to install and update legacy iOS 6 apps and tweaks:</p>
-    <p><code>https://junespark-org.github.io/cydiarepo/</code></p>
-    <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://junespark-org.github.io/cydiarepo/">Add to Cydia</a>
+    <p>Choose your architecture repository below. Legacy iOS 6 clients already using <code>https://junespark-org.github.io/cydiarepo/</code> continue working unchanged.</p>
 
+    <div class="repo-row">
+      <code>https://junespark-org.github.io/cydiarepo/32-bit/</code>
+      <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://junespark-org.github.io/cydiarepo/32-bit/">Add 32-bit to Cydia</a>
+    </div>
+    <div class="repo-row">
+      <code>https://junespark-org.github.io/cydiarepo/64-bit/</code>
+      <a class="btn alt" href="sileo://source/https://junespark-org.github.io/cydiarepo/64-bit/">Add 64-bit to Sileo</a>
+      <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://junespark-org.github.io/cydiarepo/64-bit/">Add 64-bit to Cydia</a>
+    </div>
+
+    <h2>32-bit &mdash; iOS 6 (armv7 / armv7s)</h2>
+    <p class="section-note">Source: <code>https://junespark-org.github.io/cydiarepo/32-bit/</code></p>
     <div class="apps">
       <div class="app">
         <img src="icons/org.junespark.bookorbit6.png" alt="SkeuOrbit">
@@ -64,6 +78,60 @@
         <div>
           <div class="app-name">LazyMusiCC<span class="app-ver">v1.0.1</span></div>
           <div class="app-desc">iOS 6 Notification Center widget with Flashlight toggle, Prev, Play/Pause, and Next controls.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.realmusic.png" alt="RealMusic">
+        <div>
+          <div class="app-name">RealMusic<span class="app-ver">v1.0.4</span></div>
+          <div class="app-desc">Drag-and-drop music player for iOS 6 that bypasses iTunes (Wi-Fi Drop &amp; KoitoScrob sync).</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.skdialer.png" alt="SkDialer">
+        <div>
+          <div class="app-name">SkDialer<span class="app-ver">v1.0.6</span></div>
+          <div class="app-desc">Standalone SIP/RTP VoIP dialer for iOS 6 with an obsidian-emerald, silver &amp; gold UI, 3.5&quot;/4&quot; support, Contacts, and Recents.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.skeufin.png" alt="Skeufin">
+        <div>
+          <div class="app-name">Skeufin<span class="app-ver">v1.1.8</span></div>
+          <div class="app-desc">Pure Objective-C Jellyfin &amp; Navidrome client for iOS 6 with crisp transport icons, offline downloads (Playlists/Albums/Artists + Shuffle), queue manager, transcoding, and Settings Themes.</div>
+        </div>
+      </div>
+    </div>
+
+    <h2>64-bit &mdash; iOS 10 &amp; iOS 15 (arm64)</h2>
+    <p class="section-note">Source: <code>https://junespark-org.github.io/cydiarepo/64-bit/</code> &middot; Rootful <code>iphoneos-arm</code> with <code>arm64</code> slices. (LazyMusiCC is iOS 6-only because Apple removed <code>BBWeeAppController</code>.)</p>
+    <div class="apps">
+      <div class="app">
+        <img src="icons/org.junespark.bookorbit6.png" alt="SkeuOrbit">
+        <div>
+          <div class="app-name">SkeuOrbit<span class="app-ver">v1.1.0</span></div>
+          <div class="app-desc">BookOrbit client for iOS 6 with EPUB CFI &amp; byte-weighted progress sync and Google Fonts.</div>
+        </div>
+      </div>
+      <div class="app">
+        <div class="icon-badge" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd873" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <div>
+          <div class="app-name">JuneFind<span class="app-ver">v1.0.0</span></div>
+          <div class="app-desc">Self-hosted Find My client for iOS 6 with HMAC-SHA256 signing, runtime server configuration, check-ins, and Lost Mode.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.junepass.png" alt="JunePass">
+        <div>
+          <div class="app-name">JunePass<span class="app-ver">v1.2.0</span></div>
+          <div class="app-desc">KeePass (.kdb &amp; .kdbx v3.x) vault app &amp; autofill tweak for iOS 6 (PBKDF2 passcode gate, AES-256-CBC, Salsa20, zlib, auto-lock).</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="icons/org.junespark.koitoscrobbler6.png" alt="KoitoScrob">
+        <div>
+          <div class="app-name">KoitoScrob<span class="app-ver">v1.1.2</span></div>
+          <div class="app-desc">Koito scrobbler for iOS 6 with Settings, Spotify6 MediaRemote scrobbling, Music / RealMusic / Skeufin toggles, and auto <code>/apis/listenbrainz</code>.</div>
         </div>
       </div>
       <div class="app">
