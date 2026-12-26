@@ -28,6 +28,21 @@ Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
 Name: JuneFind
 
+Package: org.junespark.junepass
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: mobilesubstrate
+Filename: debs/org.junespark.junepass_1.0.0_iphoneos-arm.deb
+Size: 103372
+MD5sum: 92ade5ba22d3ab216a767212825b2e24
+SHA1: 1fd33ef630518fd86b4d4353787f09a8ed1e0581
+SHA256: 1e61d0a66a15e536c42404b27b1d3f0fc32ef304a4a23c677e004b73b6b5b37c
+Section: Tweaks
+Description: KeePass (.kdb) vault browser and system-wide keyboard autofill tweak for iOS 6 (MobileSubstrate, AES-256-CBC, in-memory unlock).
+Author: JuneSpark
+Name: JunePass
+
 Package: org.junespark.koitoscrobbler6
 Version: 1.1.2
 Architecture: iphoneos-arm
