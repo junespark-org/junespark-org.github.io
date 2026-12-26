@@ -6,16 +6,16 @@ Codename: junespark64
 Architectures: iphoneos-arm
 Components: main
 Description: JuneSpark 64-bit (arm64) Cydia/Sileo Repository for iOS 10 & iOS 15
-Date: Sat, 26 Dec 2026 23:10:09 +0000
+Date: Sat, 26 Dec 2026 23:12:20 +0000
 MD5Sum:
- 1b93ffe58d2a406757c58680bb035745             3874 Packages
- 67b9bebe1548adcf0b4f75a48884ea40             1411 Packages.bz2
- 141fde6d1b8acec89cafd29a56c0f286             1310 Packages.gz
+ 61b9d1cd90905917faa61a48a8527054             3870 Packages
+ e6d3375597f9211b1a7edcff9b3df808             1412 Packages.bz2
+ 3d3a701d7737fd6027b563cf141fa1ce             1316 Packages.gz
 SHA1:
- 3e8d6498e66733daceb24749b5ec7ff192f217a0             3874 Packages
- e76797c468ce09fffa0c4f8afb90e8010e2acad2             1411 Packages.bz2
- 25c823c4a97a1fc7663800a581cb4222b8f9252e             1310 Packages.gz
+ 0bdd5af3a9c9672c38e7ff369b7e938c9c370577             3870 Packages
+ 781519b74c7a7effafb16d99b138b72c352ec95e             1412 Packages.bz2
+ d8a37396bfdcbe019ebe9ba37a1fa2077e4eaa16             1316 Packages.gz
 SHA256:
- 7b55ba990deefac6a8106c3e4985f2b391ea44d8dca01d70b09ebae0ef02dee5             3874 Packages
- 9505b8de90a7cb4571ff55da1b1fc474408fc15949f34dbce78a0f010fe8e290             1411 Packages.bz2
- 0c75695601255a8f38f71b1900917d7d023dbe57f45980cd4bdcaeaeb0f9f2eb             1310 Packages.gz
+ 60ce92d1036a4d206b6775aae24177dcc61e62ee245b5b01174249b1b9024671             3870 Packages
+ 1073b36dbd2fd6d6a3788a0bf7ae2f33491cd8dd55b17f4fab98f332f353203b             1412 Packages.bz2
+ 0338429b3c536082ce5fb86fef2a68d494a6fb287f18366bd2bac48c0714e7f1             1316 Packages.gz
