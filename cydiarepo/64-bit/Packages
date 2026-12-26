@@ -47,15 +47,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
 Name: JunePass
 
 Package: org.junespark.koitoscrobbler6
-Version: 1.1.2-2
+Version: 1.1.3
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.koitoscrobbler6_1.1.2-2_iphoneos-arm.deb
-Size: 426162
-MD5sum: 30ebd78a6b544a06cce5fff0a491b88c
-SHA1: ba084d7792043df57eda4ec2a422207bd1f5556e
-SHA256: 9b1b27f5ad710870cda4418809a69f0d0b4c864eff6ad091ce8cae24514e16fb
+Filename: debs/org.junespark.koitoscrobbler6_1.1.3_iphoneos-arm.deb
+Size: 428272
+MD5sum: fb8a67b806f6679661360f37edafe6c0
+SHA1: 0b336d37239a706cff60c9c43eca121b7a1e4ace
+SHA256: 758e0ead35da3a8bdbb4dd9ef2a437af60bb8e9048a7618cff86fdabe63cc524
 Section: Applications
 Description: Koito scrobbler for iOS 10/15 arm64
 Author: JuneSpark
