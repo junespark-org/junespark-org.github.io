@@ -27,14 +27,14 @@ Author: JuneSpark
 Name: KoitoScrob
 
 Package: org.junespark.skeufin
-Version: 1.0.4
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.0.4_iphoneos-arm.deb
-Size: 273084
-MD5sum: 6d86af89a79cfe6cff30549d8223bf4b
-SHA1: f2f0c2f987e8a31c088fcf56bb7ee3989490c433
-SHA256: 866d2ae9e18f1b6d8e408288de38dad37506a43f7702955a8e76cfde134bed99
+Filename: debs/org.junespark.skeufin_1.0.1_iphoneos-arm.deb
+Size: 273088
+MD5sum: bd8ec7c37e7a4b7a1027d97a9879e118
+SHA1: ba8a2688a0898ae639e60668a201d31bc22ed3ab
+SHA256: fde727785ece2b3ca65a5dd32a6fff21cedd8488fad0b50791ceabf007c2bec3
 Section: Applications
 Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (Jellyfin theme, rounded icon & About page)
 Author: JuneSpark
