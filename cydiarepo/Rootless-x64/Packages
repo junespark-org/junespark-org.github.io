@@ -15,15 +15,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
 Name: SkeuOrbit
 
 Package: org.junespark.junefind
-Version: 1.0.4-R
+Version: 1.0.5-R
 Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
-Filename: debs/org.junespark.junefind_1.0.4-R_iphoneos-arm64.deb
-Size: 229342
-MD5sum: a7b561407382d3bcb2da14c08b446c26
-SHA1: 0995dcb8a4461b6735b5da286fdad8861c236f7a
-SHA256: efb28a5e67bdd6532dcba34d27a0cde8a656f7c3d3a7fd79a4a69a9050b02a79
+Filename: debs/org.junespark.junefind_1.0.5-R_iphoneos-arm64.deb
+Size: 233270
+MD5sum: ee6795031b5521fb23392d2b8b0454c1
+SHA1: 5f94aaf2dab6e5889a4796e7f53621b968f0ff1f
+SHA256: b94738b6ab36db9d8e863f5e3e305a64888cbcc8c6f348fa952ea57095608eda
 Section: Applications
 Description: Self-hosted Find My client for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
