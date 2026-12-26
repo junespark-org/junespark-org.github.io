@@ -4,10 +4,10 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
 Filename: debs/org.junespark.bookorbit6_1.1.0_iphoneos-arm64.deb
-Size: 393088
-MD5sum: 4381f3137833df568f2cb01cbccdaf9f
-SHA1: 9a8c1bf8f85b462b6b55c96c53f6b7d9c51fc1a9
-SHA256: 0f9de5602ff515a976ce257c6a51de09dea489ed001a75783195b9880147ee64
+Size: 393012
+MD5sum: 63f7a017e643d3de8de82a3c74ce14be
+SHA1: 7f4576e66cb52032ea5149ddd04b6e44757fe9b8
+SHA256: da910e57e084ce660a22d1d050e015c6ce2a3644b273508dd83cce8709d70126
 Section: Applications
 Description: BookOrbit client for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
@@ -20,10 +20,10 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
 Filename: debs/org.junespark.junefind_1.0.0_iphoneos-arm64.deb
-Size: 29438
-MD5sum: 6527053fe36e43a07b05e7232a4703d2
-SHA1: 4fc46212c17603630624ef9d7bdb9444093bec6b
-SHA256: 747854af0ddc48537191fbfd89e62f58d9fe2846b0e6254d0aaaccb24b859364
+Size: 29370
+MD5sum: 4df092a87d5bcf72ec85bbd8fec42bed
+SHA1: 5b239bc9fb4f3face93c536891e1b03af4fd3266
+SHA256: c06ec22c7e7064497d705c3345ccd7cc256b75d2e1a879026a6819d03f53567d
 Section: Applications
 Description: Self-hosted Find My client for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
@@ -36,12 +36,12 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: ellekit | mobilesubstrate, firmware (>= 15.0)
 Filename: debs/org.junespark.junepass_1.2.0_iphoneos-arm64.deb
-Size: 155922
-MD5sum: 4a03d4faa2e6428b5d8ff28633c36cd3
-SHA1: cd8fb06b71aa4d122b77321cb6ca7bb5de1ef3c7
-SHA256: 78145f672ea03269cc126457dd90627a59c30242026e28421ed647a155b33995
+Size: 155856
+MD5sum: f3a05eeb63f4b412dd4b2d2b6e33762d
+SHA1: cd9679834fa84d6d7914893ff8715ed8d91c45aa
+SHA256: 34eb352dd56431ab8265bdcc158c18d96ecc827a26250dcb0399ce89d14286e3
 Section: Tweaks
-Description: KeePass (.kdb & .kdbx v3.x) vault app and autofill tweak for rootless iOS 15+ (Dopamine /var/jb, arm64).
+Description: KeePass (.kdb & .kdbx v3.x) vault app and autofill tweak for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
 Name: JunePass
@@ -52,10 +52,10 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
 Filename: debs/org.junespark.koitoscrobbler6_1.1.2_iphoneos-arm64.deb
-Size: 426368
-MD5sum: fc506ea8ca2a6269ec17433ecd03d4fa
-SHA1: 3f7ff63d622ebce8a549a6fa14469e938dd82375
-SHA256: 9f576527cba5f234ba1ce163812ee689ab420e0c0f251e800ccc7fad57f79029
+Size: 426286
+MD5sum: ab447078ca264b0d0316727154c15f58
+SHA1: 00b7b2085e3b6f73598ce46e12d223ddda90ec9d
+SHA256: dbfd18df4a2756884cb6bd1ec86ece1449b03c37fb33c8135d4430a70cf8ea21
 Section: Applications
 Description: Koito scrobbler for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
@@ -68,10 +68,10 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
 Filename: debs/org.junespark.realmusic_1.0.4_iphoneos-arm64.deb
-Size: 385202
-MD5sum: 2b2d5a11ee4ea4b4fbcc73e352654f35
-SHA1: cd2c4da65dcaec8dfadce1ca28e7e48f4be1e70c
-SHA256: 46daf32454aa7a86300974cf6d86905c5ef9c4749538753b39193d415aef554d
+Size: 385152
+MD5sum: a0a7326fe89ac6813f430a2518d75793
+SHA1: b39830e864b0890832f798be3c7965b179fe4016
+SHA256: 70e946be09b724fab97980d41eab1937d4de88adee5adc6d7a06ca7a4e32e6b9
 Section: Applications
 Description: Drag-and-drop music player for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
@@ -84,10 +84,10 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
 Filename: debs/org.junespark.skdialer_1.0.6_iphoneos-arm64.deb
-Size: 224200
-MD5sum: 611616056cde3596b1abc493448eb8ce
-SHA1: d7a4a07c4aafe4d6917e88639f1ad1e5f450d2ef
-SHA256: 31a610df7b51162a279d73f973634758deeb2301aaf163f139f31b0d58e7ff06
+Size: 224144
+MD5sum: 36c131d2a9914f39eced95310f4041c2
+SHA1: 35f26cccc33222d995bfcde0538ab43d940bd2d2
+SHA256: bd2561c33114c642b6eaf6f2c45df18aa3f165836c6780fc6daa094993c8adbc
 Section: Applications
 Description: Elegant SIP VoIP dialer for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
@@ -100,10 +100,10 @@ Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
 Filename: debs/org.junespark.skeufin_1.1.8_iphoneos-arm64.deb
-Size: 382848
-MD5sum: cf787f89d6c17b904efde3cf2da52f9e
-SHA1: 835e091557c8757aa8ab504e0113393fad0ce490
-SHA256: 6bcf84b80192c61cb9f4d0a38c17d56aeb83b38db8ae74a16008a4f583cc02f7
+Size: 382774
+MD5sum: 9dc97e283e5ca62878c8e8ae86110a8e
+SHA1: 7fbcce95fc6af35a8b3376fec402ee402e338a8e
+SHA256: 706cf22d5a41d7f23f96817129e58649476f89164adcb896648e7bff452cf087
 Section: Applications
 Description: Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64)
 Author: JuneSpark
