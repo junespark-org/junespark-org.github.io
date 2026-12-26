@@ -59,16 +59,16 @@ Name: Skeufin
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeufin.png
 
 Package: org.junespark.skeuphone
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeuphone_1.0.2_iphoneos-arm.deb
-Size: 278044
-MD5sum: 9ea3215fb1655bc45364123b9625ba95
-SHA1: 63d8a0fdb3eb174af01722c537ea248a475f725c
-SHA256: 2db060f87c497856685fa3cc62b8d37d4b79d8a42467f45e1b23853386001be2
+Filename: debs/org.junespark.skeuphone_1.0.3_iphoneos-arm.deb
+Size: 278622
+MD5sum: f8189048f798f5f3c5af31da5c04e6d0
+SHA1: d7fcb3da1828c984b90b438058577f1488fb5538
+SHA256: b644ae0558a6b387a659d40f5836fdd0a60326b484794d9e52c32a982e21c8ba
 Section: Applications
-Description: Standalone SIP/RTP dialer for iOS 6 (Contacts, Recents, custom icon)
+Description: Standalone SIP/RTP dialer for iOS 6 (4-inch iPhone 5 support, Contacts, Recents)
 Author: JuneSpark
 Name: SkeuPhone
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeuphone.png
