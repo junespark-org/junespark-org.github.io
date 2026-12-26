@@ -4,9 +4,9 @@ Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Filename: debs/org.junespark.bookorbit6_1.0.4_iphoneos-arm.deb
 Size: 924120
-MD5sum: 3c62e4ff3f4630a5f9216a976027762b
-SHA1: bd3917cc6bbc4c039517ddd6138056462a58d720
-SHA256: 5b9cef1b65606ef08afc677674c9334168ac57784535ef0632a90824fbe67b95
+MD5sum: 881d7a572cb7eafdeccc9a4de0d7e111
+SHA1: 79e0686ca3e9ed3e844539a1e2fa822f51a1cf10
+SHA256: e920cd80dfca80227fb45513674e3dbca8fe90fd939e3cde11902e76d0ff46e5
 Section: Applications
 Description: BookOrbit client for iOS 6 (in-app changelog, persistent Keychain, 4-inch full screen, rounded icon & About page)
 Author: JuneSpark
@@ -17,12 +17,12 @@ Version: 1.0.7
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Filename: debs/org.junespark.koitoscrobbler6_1.0.7_iphoneos-arm.deb
-Size: 988772
-MD5sum: 405af9af5a6f0e53287401e2516bc4fb
-SHA1: 79a61fa7334fa991992da685929f2076bd462bbd
-SHA256: 3b8360092a47d7a5964aa97fa1472d8bbfd59a1821cf044cc769c8815347a0b2
+Size: 988748
+MD5sum: c694ff8b2f1a430b2f00359a9d8dec14
+SHA1: 3d748449c0adb245e6c699e7e9abdf158fc517b8
+SHA256: ab9f255dcc6287c7fb3c5707942a36c3ba3317d013ae87fca76749737ffff03f
 Section: Applications
-Description: Koito scrobbler for stock iOS 6 Music.app & Skeufin inbox (in-app changelog, persistent Keychain, 4-inch full screen, gold theme, rounded icon & About page)
+Description: Koito scrobbler for stock iOS 6 Music.app, Skeufin & RealMusic inbox (in-app changelog, persistent Keychain, gold theme, rounded icon)
 Author: JuneSpark
 Name: KoitoScrob
 
@@ -31,12 +31,26 @@ Version: 1.0.5
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Filename: debs/org.junespark.skeufin_1.0.5_iphoneos-arm.deb
-Size: 1189890
-MD5sum: 9bd651008427809de068db6638bc20a7
-SHA1: c23e3f173314d8d4e9aeda13e11a8b562a34b749
-SHA256: f5a396ba73cd7753fac6462f03ed3e46b3db2da11539e80edbc965cda5b359dd
+Size: 1189886
+MD5sum: bc245bdb975511f2209e1db640472cd6
+SHA1: 648aa532826dbdaff556be69a38f98e4a15ddf0a
+SHA256: 2ca32c75f8d28a3706fd9ad4eae4e23d6ae85d5e9c3f18da2e7db8dd895d8d3a
 Section: Applications
 Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (Settings, KoitoScrob handoff toggle, in-app changelog, persistent Keychain, Jellyfin theme & rounded icon)
 Author: JuneSpark
 Name: Skeufin
+
+Package: org.junespark.realmusic
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Filename: debs/org.junespark.realmusic_1.0.0_iphoneos-arm.deb
+Size: 472566
+MD5sum: 930881988a4ca68b3a30dd7227b5427a
+SHA1: 50b81e944d1cc557cf5c44eaa608c1ded5bddc2e
+SHA256: 8fa6df00cdf53ce424fae93695dcbafcd7430290f541eb52f86c5ecc7949bb21
+Section: Applications
+Description: Drag-and-drop music player for iOS 6 bypassing iTunes (Wi-Fi Drop, Finder Files, /var/mobile/Media/RealMusic, playlists, .m3u, shuffle, repeat, lock screen controls & KoitoScrob)
+Author: JuneSpark
+Name: RealMusic
 
