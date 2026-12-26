@@ -1,13 +1,13 @@
 Package: org.junespark.bookorbit6
-Version: 1.1.0
+Version: 1.1.0-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.bookorbit6_1.1.0_iphoneos-arm.deb
-Size: 392898
-MD5sum: 5e723dc1e97e8104c734c05ef551ca7d
-SHA1: 801669af689b28de806e53441a90fb06d8c1339e
-SHA256: d2adcc78d8f074308d74598d539d7c817d9b20196ea288443fe0e2975c114071
+Filename: debs/org.junespark.bookorbit6_1.1.0-2_iphoneos-arm.deb
+Size: 392894
+MD5sum: d7d21d82c0beda818cfcf491ce10cb16
+SHA1: 80e572891c76617ebedbc69ca7e1adc26d6d5023
+SHA256: 2325c71f6c7da31ce12047c9ce02d660b109d41857fadd54882092426d9f11e8
 Section: Applications
 Description: BookOrbit client for iOS 10/15 arm64
 Author: JuneSpark
@@ -15,15 +15,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
 Name: SkeuOrbit
 
 Package: org.junespark.junefind
-Version: 1.0.0
+Version: 1.0.0-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.junefind_1.0.0_iphoneos-arm.deb
-Size: 29270
-MD5sum: 3c7fba8e1f8f0143ad43e82f3d9ddbb8
-SHA1: 1f1ec202c160b3eeafb96ec32c036240593ac5a5
-SHA256: 8cff6faf3d44148660f175d6a181e93cef4bc047ca2ecbff587fd4e1e292d57f
+Filename: debs/org.junespark.junefind_1.0.0-2_iphoneos-arm.deb
+Size: 29286
+MD5sum: 09bb9c670b9d01db85f1bab88b4c770f
+SHA1: e0744b933df1bd68124460542b30ffad8f8d8cac
+SHA256: d2fce3236b43d5d19a43a140dc8a8f5096a9dc9939e9aaab856618790ae01b68
 Section: Applications
 Description: Self-hosted Find My client for iOS 10/15 arm64
 Author: JuneSpark
@@ -31,15 +31,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
 Name: JuneFind
 
 Package: org.junespark.junepass
-Version: 1.2.0
+Version: 1.2.0-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: mobilesubstrate, firmware (>= 10.0)
-Filename: debs/org.junespark.junepass_1.2.0_iphoneos-arm.deb
-Size: 155724
-MD5sum: 2f64f0dbacee4631856f36bdc3f395be
-SHA1: fcea8fdabf05ff805d507b830cacc0e35bc40018
-SHA256: 8611f3179393b110a50cd5f5a2aca8e8a7d1f717c70964e99bd091e7d4820754
+Filename: debs/org.junespark.junepass_1.2.0-2_iphoneos-arm.deb
+Size: 155746
+MD5sum: 700337cf25dc3de0d74608a7f78cc7f5
+SHA1: 86e21e42afb330e1ca704fdd3a012968d4a0fbaf
+SHA256: d78f9a8d4c438e99b48420293e751828f2bd7fffcd1f2e0e4821e1d37744620b
 Section: Tweaks
 Description: KeePass (.kdb & .kdbx v3.x) vault app and autofill tweak for iOS 10/15 arm64
 Author: JuneSpark
@@ -47,15 +47,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
 Name: JunePass
 
 Package: org.junespark.koitoscrobbler6
-Version: 1.1.2
+Version: 1.1.2-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.koitoscrobbler6_1.1.2_iphoneos-arm.deb
-Size: 426160
-MD5sum: 7518655edb8b89d660fce7cc9609efa0
-SHA1: aad847a5c6a770b515e471946e07ba6dec93fb30
-SHA256: b9c24f745c3c3bbba8b7bff6e9056709c77e310b31a74560e5c56f522c500a7b
+Filename: debs/org.junespark.koitoscrobbler6_1.1.2-2_iphoneos-arm.deb
+Size: 426162
+MD5sum: 30ebd78a6b544a06cce5fff0a491b88c
+SHA1: ba084d7792043df57eda4ec2a422207bd1f5556e
+SHA256: 9b1b27f5ad710870cda4418809a69f0d0b4c864eff6ad091ce8cae24514e16fb
 Section: Applications
 Description: Koito scrobbler for iOS 10/15 arm64
 Author: JuneSpark
@@ -63,15 +63,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 Name: KoitoScrob
 
 Package: org.junespark.realmusic
-Version: 1.0.4
+Version: 1.0.4-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.realmusic_1.0.4_iphoneos-arm.deb
-Size: 385032
-MD5sum: b393cc9b29c9bd9601a3ed5780b7a04f
-SHA1: 5debf47cdf681c0a6dadb52655e4ee266b2c8ae2
-SHA256: 1b33ee54e17695a843e4799e7acbde4aa9253ce73b3ae5ecbcd18c789dc3a664
+Filename: debs/org.junespark.realmusic_1.0.4-2_iphoneos-arm.deb
+Size: 385002
+MD5sum: b669ea23285566c2ac798a327dea31a7
+SHA1: 2f7beaeddda43a77d4715b36436b88d9d143434c
+SHA256: 5785a7973d7727959034ad911a9b41d8aaea8b5b6c3a4e020a5a9eec00ab0dd3
 Section: Applications
 Description: Drag-and-drop music player for iOS 10/15 arm64
 Author: JuneSpark
@@ -79,15 +79,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.realmusic.png
 Name: RealMusic
 
 Package: org.junespark.skdialer
-Version: 1.0.6
+Version: 1.0.6-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.skdialer_1.0.6_iphoneos-arm.deb
-Size: 224028
-MD5sum: 0601daa4b1afa6869e49ff2fda41e210
-SHA1: f65819f63838f425b44f5de7539c6f70f5c0d04e
-SHA256: a6a8058eb3d55b50019ac58156107941d859a2e2fe6bca8f7c71d6ab1660bda5
+Filename: debs/org.junespark.skdialer_1.0.6-2_iphoneos-arm.deb
+Size: 223926
+MD5sum: 80a6e4c378657a06dcaf862c8593aa5b
+SHA1: f0c79b347fe2bd93d44c002ed4b783672720cc38
+SHA256: bc22941b588518f70eeb01c297e655c88af8f9bf9df8ccf51245aba617b80848
 Section: Applications
 Description: Elegant SIP VoIP dialer for iOS 10/15 arm64
 Author: JuneSpark
@@ -95,15 +95,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.1.8
+Version: 1.1.8-2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.skeufin_1.1.8_iphoneos-arm.deb
-Size: 382652
-MD5sum: 5a480ba0f0adf9698ccb82f94f5b34d4
-SHA1: bcded6105e49e39a3f615e9e385af7928250292c
-SHA256: f5821a2d6cf70b86439ad19c7d127f5c8b4030efd586c96992acbe10e4e4c2e4
+Filename: debs/org.junespark.skeufin_1.1.8-2_iphoneos-arm.deb
+Size: 382648
+MD5sum: 14f5584d4d9275a8baf59f70c5784bc5
+SHA1: 7056230516c42f6793f57cee7acb2f91405138d8
+SHA256: d34845052bbd14406aed229df3d2063667ee8d029c620918496710f9aa6bd32e
 Section: Applications
 Description: Jellyfin & Navidrome client for iOS 10/15 arm64
 Author: JuneSpark
