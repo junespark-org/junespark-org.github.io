@@ -44,16 +44,16 @@ Name: RealMusic
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.realmusic.png
 
 Package: org.junespark.skeufin
-Version: 1.1.2
+Version: 1.1.3
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.1.2_iphoneos-arm.deb
-Size: 442032
-MD5sum: 1db62cb3cf1cf12b867eef62274a573f
-SHA1: cecc7da1c33ea7bfa3c50eb34629b0a518a0a96d
-SHA256: 2b4f9810d039d2f13a57bf109454a54eb69a15c5182ea376746e18ce7e44be24
+Filename: debs/org.junespark.skeufin_1.1.3_iphoneos-arm.deb
+Size: 489262
+MD5sum: 4a501e0bf980f405a6f1c5b61ecafe9c
+SHA1: e00d875a5e58366b90cd2283321347292ba60179
+SHA256: 608c55c9e341a86b97da1953de1d606341231525dd8907a143981e2fe0c79eb8
 Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6
+Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (offline downloads & transcoding)
 Author: JuneSpark
 Name: Skeufin
 Icon: https://junespark-org.github.io/cydiarepo/icons/org.junespark.skeufin.png
