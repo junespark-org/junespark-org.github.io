@@ -15,15 +15,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
 Name: SkeuOrbit
 
 Package: org.junespark.junefind
-Version: 1.0.5
+Version: 1.0.6
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.junefind_1.0.5_iphoneos-arm.deb
-Size: 233170
-MD5sum: cf4f6424cca2d189aac1aa30ecb28fff
-SHA1: dc4cdbaf55a6ad3fc4e0fa8061ddf33c55d7e566
-SHA256: 00ec8458f36a432d6dcd4097ae251c393107bbd5b5126322020954c0436674a9
+Filename: debs/org.junespark.junefind_1.0.6_iphoneos-arm.deb
+Size: 233784
+MD5sum: 9dc9d5efe7c44fface92d5d31180428b
+SHA1: 31b675aca61c7cb90d47d10b599d775d49dc6fc4
+SHA256: 772dcf3782638e1e9995728c0549d62a819d8f18df02041bbce242a1fd1e799f
 Section: Applications
 Description: Self-hosted Find My client for iOS 10/15 arm64
 Author: JuneSpark
