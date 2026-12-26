@@ -13,30 +13,30 @@ Author: JuneSpark
 Name: SkeuOrbit
 
 Package: org.junespark.koitoscrobbler6
-Version: 1.0.3b
+Version: 1.0.4
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.koitoscrobbler6_1.0.3b_iphoneos-arm.deb
-Size: 250264
-MD5sum: d5628610454594a00eb3f8c92ef0482c
-SHA1: 58dd803e3f2fa2a9346869e6ceee73b0e27d6419
-SHA256: cb3e01d4cef10da134562ea3455a64fdf3ddff13c0ce124bfb5203e1a11fc50b
+Filename: debs/org.junespark.koitoscrobbler6_1.0.4_iphoneos-arm.deb
+Size: 250350
+MD5sum: feaf31e6334be42f250b620910950f10
+SHA1: 70f6cb19b52706c86b7bdca3ff3940842ab12bec
+SHA256: 0565d38135cfbc82f4189cb2407443a3d991541c13a9019b4513133a8d1a27b3
 Section: Applications
-Description: Koito scrobbler for stock iOS 6 Music.app (rounded icon & About page)
+Description: Koito scrobbler for stock iOS 6 Music.app (gold theme, rounded icon & About page)
 Author: JuneSpark
 Name: KoitoScrob
 
 Package: org.junespark.skeufin
-Version: 1.0.0b
+Version: 1.0.4
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.0.0b_iphoneos-arm.deb
-Size: 271128
-MD5sum: 53a2daa5d0e93bf7e823b213574d2f8b
-SHA1: 0316cca0eda55797981b1fd7c702db6c34b266ac
-SHA256: edf2760371e606ba9e0403b7a42bb4c15452fb164d6783df45570f1555632c1e
+Filename: debs/org.junespark.skeufin_1.0.4_iphoneos-arm.deb
+Size: 273084
+MD5sum: 6d86af89a79cfe6cff30549d8223bf4b
+SHA1: f2f0c2f987e8a31c088fcf56bb7ee3989490c433
+SHA256: 866d2ae9e18f1b6d8e408288de38dad37506a43f7702955a8e76cfde134bed99
 Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (rounded icon & About page)
+Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 (Jellyfin theme, rounded icon & About page)
 Author: JuneSpark
 Name: Skeufin
 
