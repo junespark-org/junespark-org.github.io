@@ -119,15 +119,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
 Name: Skeufin
 
 Package: org.junespark.skeuseappfix
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: mobilesubstrate
-Filename: debs/org.junespark.skeuseappfix_1.0.1_iphoneos-arm.deb
-Size: 30776
-MD5sum: 77a526f07bc406d033247c445f52c534
-SHA1: c66d5d37d69e13f0aa1700eb2b041e1974246f5a
-SHA256: 07470dcd9e122bb7176fba37de21de4e9ac6bafd3b7d4e530bb52828534f6c0d
+Filename: debs/org.junespark.skeuseappfix_1.0.2_iphoneos-arm.deb
+Size: 33684
+MD5sum: adcaffdca35e50a88ab9ca955907f140
+SHA1: c25bc7ab23400918a105d37ee1528503d7d1c5e5
+SHA256: 0fceaacc438d87d688bf797661226d573a056dadf8f4d259ab81caef33b6a728
 Section: Tweaks
 Description: Fixes SkeuSE iOS 6 CoreData & DataProtection ENOTSUP crashes (VLC, Temple Run 2, YouTube, gamed) and NSURLProtocol races (SpeedTest)
 Author: JuneSpark
