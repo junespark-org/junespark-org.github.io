@@ -47,17 +47,17 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
 Name: JunePass
 
 Package: org.junespark.koitoscrobbler6
-Version: 1.1.3-R2
+Version: 1.1.4-R
 Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
-Filename: debs/org.junespark.koitoscrobbler6_1.1.3-R2_iphoneos-arm64.deb
-Size: 428554
-MD5sum: fdfdfaca8fbd46827f21b3f565fe401f
-SHA1: 1df656a6a334b4f2704b31612c2f55feb40aa5ad
-SHA256: e4d621901f3ab14f23b7d481bddfaaf17c6821d30d7b5a6dc43cdaa606719741
+Filename: debs/org.junespark.koitoscrobbler6_1.1.4-R_iphoneos-arm64.deb
+Size: 438844
+MD5sum: d3c26c22d0ca5e6609ca00096a58eebf
+SHA1: 0ded473f3665d81b1d81c53a3ebf146e8d205e8d
+SHA256: a6d453af130118c323973a75ca9480f22313773ff589efde3254d600f9411146
 Section: Applications
-Description: Koito scrobbler for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Description: Koito scrobbler for rootless iOS 15+ (Dopamine /var/jb, arm64) with automatic background stream catching & MediaRemote app detection
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 Name: KoitoScrob
@@ -95,17 +95,17 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.2.0-R
+Version: 1.2.1-R
 Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
-Filename: debs/org.junespark.skeufin_1.2.0-R_iphoneos-arm64.deb
-Size: 385388
-MD5sum: 77e53755adeb2367ff9f09dbc550771a
-SHA1: 93d4be733f5f995f020d64ff8d1b543ee2079c77
-SHA256: dcfe7ab77cf4f7024bdf79bab91e0ac0c3314d2b7874c0cb9de3797fecd5afaa
+Filename: debs/org.junespark.skeufin_1.2.1-R_iphoneos-arm64.deb
+Size: 413460
+MD5sum: 1fe59148c5e142ed9dc6c6c983ff586e
+SHA1: fb006d1e7bc66a5e49bc76e1995140b8519ad5a8
+SHA256: ae39ba73dbe744cb6519aa549bf79faa6111ffbb3c84c7cf3dc51438915b51bf
 Section: Applications
-Description: Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64)
+Description: Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64) with Search & Music Albums/Tracks/Artists
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
 Name: Skeufin

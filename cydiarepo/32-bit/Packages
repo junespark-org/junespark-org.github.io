@@ -45,17 +45,18 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
 Name: JunePass
 
 Package: org.junespark.koitoscrobbler6
-Version: 1.1.2
+Version: 1.1.4
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.koitoscrobbler6_1.1.2_iphoneos-arm.deb
-Size: 501352
-MD5sum: d429106922140c3b1b0ca6627864b25c
-SHA1: 7daef43f827696cb68316abb8de610dfd8b2dd0e
-SHA256: cf32a6560ba2714972e9156153ae12c36cf5adfe339f2b710e86fd5d1c6e06e3
+Filename: debs/org.junespark.koitoscrobbler6_1.1.4_iphoneos-arm.deb
+Size: 524596
+MD5sum: aa74a19159ec3c170c5cc28546d84a26
+SHA1: 0dce63f478841cd40c969cdea31d60aaa62c82c9
+SHA256: e18aafc150a596b0788e6d028c27ab4a312bff2876040545afb014acbfbd37b0
 Section: Applications
-Description: Koito scrobbler with Settings, Spotify6 MediaRemote scrobbling, stock Music / RealMusic / Skeufin toggles, gold K icon & auto /apis/listenbrainz
+Description: Koito scrobbler with automatic background stream catching, accurate MediaRemote app detection & Settings
 Author: JuneSpark
+Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 Name: KoitoScrob
 
 Package: org.junespark.lazymusicc
@@ -103,16 +104,16 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.1.8
+Version: 1.2.1
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.1.8_iphoneos-arm.deb
-Size: 528330
-MD5sum: ac0a0e4da2c3ae64379f7c4925b10120
-SHA1: 7ed6e6a4810a2d21bff5abcf747970645958f6d1
-SHA256: bf0ad931b4725bdc8ad269ddaf2dfb8dc7f0ab6a9694e6b4ad3abcaf107e07ff
+Filename: debs/org.junespark.skeufin_1.2.1_iphoneos-arm.deb
+Size: 587712
+MD5sum: e19900692cf6524fc3ef702694ceb129
+SHA1: 24e96d1eaf1b63b86ad9947292ed263ab8e2ae2c
+SHA256: 974bfd0686bb78fe3f1ec286137010a3284969aca8ebc4176735d47199ca7de5
 Section: Applications
-Description: Jellyfin & Navidrome client for iOS 6
+Description: Jellyfin & Navidrome client with Search, Music Albums/Tracks/Artists buttons, offline downloads & themes
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
 Name: Skeufin
