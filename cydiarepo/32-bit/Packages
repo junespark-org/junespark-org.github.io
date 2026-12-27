@@ -29,17 +29,17 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
 Name: JuneFind
 
 Package: org.junespark.junepass
-Version: 1.2.5
+Version: 1.2.6
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: mobilesubstrate
-Filename: debs/org.junespark.junepass_1.2.5_iphoneos-arm.deb
-Size: 379176
-MD5sum: 873e39d7d293d802d30bb8db005d0b47
-SHA1: f396a8268b6ab97e84a869fb58d81e566c53a33c
-SHA256: 0d877fafd83f22022133ff21254c613eebe24f4af43cf1bf6962cada5364d5c2
+Filename: debs/org.junespark.junepass_1.2.6_iphoneos-arm.deb
+Size: 424014
+MD5sum: 7e40957369cbc0dcb95d6c07ff03b4f0
+SHA1: c5007e40935a31d4a7baf1c0049bff64627c73e2
+SHA256: 74441ed4bb4093ad97abec6e4a5c4693a19934f3cf1c5e536d87f8383d453f25
 Section: Applications
-Description: KeePass (.kdb, .kdbx v3 & v4 Argon2/ChaCha20) vault app & autofill tweak for iOS 6 (PBKDF2 passcode gate, AES-256, ChaCha20, Salsa20, auto-lock)
+Description: KeePass (.kdb, .kdbx v3 & v4 Argon2/ChaCha20) vault app, vault manager, & autofill tweak for iOS 6 (PBKDF2 passcode gate, AES-256, ChaCha20, Salsa20, auto-lock)
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.junepass.png
 Name: JunePass
