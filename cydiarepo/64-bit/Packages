@@ -98,13 +98,14 @@ Package: org.junespark.skeufin
 Version: 1.2.3
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
+Depends: firmware (>= 10.0)
 Filename: debs/org.junespark.skeufin_1.2.3_iphoneos-arm.deb
-Size: 613628
-MD5sum: ff889fdefe455929a198d4193325b5b2
-SHA1: 82982b9173e916e35d842561f352b1c2ee551df0
-SHA256: 6cab4ba28d3b1f207d5cb710007f2f1de416150650a9f248631e5eeddabcb48f
+Size: 425888
+MD5sum: 0e68c7cd68abb81e67737cf2bcf2253e
+SHA1: 2d0b0e38c81570babe39195350965459361ab27f
+SHA256: 1f9c29a57d4064a7493c7aff7018f2e1be750dae21c238b5af2b9aa5687e9289
 Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for iOS 6 with 5-tab RealMusic-style UI, manual library sync, offline downloads, queue, and KoitoScrob
+Description: Pure Objective-C Jellyfin & Navidrome client for iOS 10/15 arm64 with 5-tab RealMusic-style UI, manual library sync, downloads, and KoitoScrob
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
 Name: Skeufin
