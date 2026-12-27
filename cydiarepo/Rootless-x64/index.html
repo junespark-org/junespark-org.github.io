@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JuneSpark GitHub Repo — 64-R (Rootless)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background: #071d33;
+      background-image: radial-gradient(circle at 50% 0%, #103c68 0%, #071d33 68%);
+      color: #eef5fc;
+      max-width: 780px;
+      margin: 28px auto 48px;
+      padding: 0 16px;
+    }
+    .shell {
+      background: #0b2b4a;
+      border: 1px solid #225584;
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 0 14px 36px rgba(0,0,0,0.42), inset 0 1px 0 rgba(255,255,255,0.12);
+    }
+    .hero { text-align: center; padding-bottom: 18px; border-bottom: 1px solid rgba(56,118,176,0.35); }
+    .pill-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(255,216,115,0.12);
+      border: 1px solid rgba(255,216,115,0.42);
+      color: #ffe08a;
+      font-size: 11.5px;
+      font-weight: bold;
+      letter-spacing: 0.4px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; color: #ffffff; text-shadow: 0 1px 2px rgba(0,0,0,0.5); }
+    .sub { margin: 0 auto; max-width: 560px; color: #b6d0e8; font-size: 13.5px; line-height: 1.5; }
+    code {
+      background: #051627;
+      border: 1px solid rgba(95,150,205,0.28);
+      padding: 3px 7px;
+      border-radius: 6px;
+      color: #e9f4ff;
+      font-size: 12px;
+      word-break: break-all;
+    }
+    .folders {
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: flex;
+      -webkit-flex-wrap: wrap;
+      flex-wrap: wrap;
+      margin: 18px -6px 8px;
+    }
+    .folder-col {
+      width: 33.333%;
+      padding: 6px;
+    }
+    @media (max-width: 660px) {
+      .folder-col { width: 100%; }
+    }
+    .fcard {
+      background: linear-gradient(180deg, #123c66 0%, #0a2540 100%);
+      border: 1px solid #2b6396;
+      border-radius: 13px;
+      padding: 14px 13px;
+      height: 100%;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.14);
+    }
+    .fcard.c64 { background: linear-gradient(180deg, #11473b 0%, #092922 100%); border-color: #2f856d; }
+    .fcard.crl { background: linear-gradient(180deg, #35215c 0%, #1d1136 100%); border-color: #7954bd; }
+    .fhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+    .ftitle { font-weight: bold; font-size: 15.5px; color: #fff; text-decoration: none; }
+    .ftitle:hover { text-decoration: underline; }
+    .fcount {
+      font-size: 11px; font-weight: bold; padding: 2px 8px; border-radius: 999px;
+      background: rgba(0,0,0,0.32); color: #ffd873; border: 1px solid rgba(255,216,115,0.35);
+    }
+    .fmeta { font-size: 12px; color: #c4dcf2; margin-bottom: 9px; line-height: 1.35; }
+    .furl {
+      display: block; background: rgba(4,16,28,0.68); border: 1px solid rgba(255,255,255,0.14);
+      padding: 6px 8px; border-radius: 7px; font-family: monospace; font-size: 11px;
+      color: #eaf4ff; word-break: break-all; margin-bottom: 9px;
+    }
+    .fbtns { display: flex; flex-wrap: wrap; gap: 6px; }
+    a.btn, button.btn {
+      display: inline-block; padding: 6px 10px; border-radius: 7px;
+      background: linear-gradient(180deg, #2670b8 0%, #174c82 100%);
+      border: 1px solid #67a7e6; color: #fff; text-decoration: none;
+      font-weight: bold; font-size: 11.5px; cursor: pointer;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.28);
+    }
+    a.btn.green { background: linear-gradient(180deg, #228b63 0%, #13593e 100%); border-color: #58c99c; }
+    a.btn.purple { background: linear-gradient(180deg, #6e45b8 0%, #482980 100%); border-color: #ab87ed; }
+    a.btn.ghost, button.btn.ghost {
+      background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.24); font-weight: 600;
+    }
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 6px; justify-content: center;
+      margin: 16px 0 6px;
+    }
+    .tab-btn {
+      padding: 6px 13px; border-radius: 999px; border: 1px solid #2b6090;
+      background: #082038; color: #b8d3ec; font-size: 12px; font-weight: bold; cursor: pointer;
+    }
+    .tab-btn.active { background: #1c5b96; color: #fff; border-color: #72b2f0; }
+    .sec {
+      margin-top: 18px; background: rgba(6,22,39,0.55); border: 1px solid rgba(46,102,153,0.45);
+      border-radius: 12px; padding: 14px 14px 6px;
+    }
+    .sec-hdr { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid rgba(46,102,153,0.45); }
+    .sec-title { margin: 0; font-size: 16px; color: #ffd873; }
+    .sec-sub { font-size: 12px; color: #90b8de; margin: 6px 0 8px; }
+    .app {
+      display: flex; align-items: center; gap: 13px; padding: 10px 4px;
+      border-bottom: 1px solid rgba(36,84,128,0.42);
+    }
+    .app:last-child { border-bottom: none; }
+    .app img { width: 46px; height: 46px; border-radius: 10px; flex-shrink: 0; box-shadow: 0 2px 6px rgba(0,0,0,0.4); }
+    .icon-badge {
+      width: 46px; height: 46px; border-radius: 10px; flex-shrink: 0;
+      background: linear-gradient(180deg, #1b4b75 0%, #0d2b47 100%);
+      border: 1px solid rgba(255,216,115,0.45);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .app-body { flex: 1; min-width: 0; }
+    .app-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .app-name { font-weight: bold; font-size: 14.5px; color: #fff; }
+    .app-ver {
+      display: inline-block; font-weight: 600; font-size: 11.5px; color: #9ed0ff;
+      background: rgba(34,104,170,0.32); border: 1px solid rgba(114,178,240,0.32);
+      padding: 1px 7px; border-radius: 999px; margin-left: 6px;
+    }
+    .deb-link {
+      font-size: 11px; color: #b9d9f7; text-decoration: none;
+      padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.15); white-space: nowrap;
+    }
+    .deb-link:hover { background: rgba(255,255,255,0.14); color: #fff; }
+    .app-desc { font-size: 12.5px; color: #b8cfe5; margin-top: 3px; line-height: 1.38; }
+    .mirrors {
+      margin-top: 18px; text-align: center; font-size: 12px; color: #8cb4da;
+      border-top: 1px solid rgba(56,118,176,0.35); padding-top: 14px;
+    }
+    .back-link { display: inline-block; margin-bottom: 12px; color: #9ed0ff; text-decoration: none; font-size: 13px; font-weight: bold; }
+    .back-link:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="shell">
+    <a class="back-link" href="../">&larr; Back to JuneSpark Repo Directory</a>
+    <div class="hero">
+      <div class="pill-tag">&#128194; APT / CYDIA / SILEO SOURCE</div>
+      <h1>JuneSpark GitHub Repo — 64-R (Rootless)</h1>
+      <p class="sub">Dopamine iOS 15+ Rootless (/var/jb, iphoneos-arm64) Repository</p>
+      <p style="margin:12px 0 10px"><code>https://junespark-org.github.io/cydiarepo/Rootless-x64/</code></p>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><a class="btn green" href="sileo://source/https://junespark-org.github.io/cydiarepo/Rootless-x64/">Add to Sileo</a></div>
+    </div>
+    <div class="sec">
+      <div class="apps">
+      <div class="app">
+        <img src="../icons/org.junespark.bookorbit6.png" alt="SkeuOrbit">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">SkeuOrbit<span class="app-ver">v1.1.0-R</span></div>
+            <a class="deb-link" href="debs/org.junespark.bookorbit6_1.1.0-R_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">BookOrbit client with EPUB CFI &amp; byte-weighted progress sync and Google Fonts.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="../icons/org.junespark.junefind.png" alt="JuneFind">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">JuneFind<span class="app-ver">v1.0.6-R</span></div>
+            <a class="deb-link" href="debs/org.junespark.junefind_1.0.6-R_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">Self-hosted Find My client with HMAC-SHA256 signing, one-tap <code>junefind://</code> setup, check-ins, and Lost Mode.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="../icons/org.junespark.junepass.png" alt="JunePass">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">JunePass<span class="app-ver">v1.2.0-R</span></div>
+            <a class="deb-link" href="debs/org.junespark.junepass_1.2.0-R_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">KeePass (.kdb &amp; .kdbx v3.x) vault app &amp; autofill tweak (PBKDF2 passcode gate, AES-256-CBC, Salsa20, zlib, auto-lock).</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="../icons/org.junespark.koitoscrobbler6.png" alt="KoitoScrob">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">KoitoScrob<span class="app-ver">v1.1.3-R2</span></div>
+            <a class="deb-link" href="debs/org.junespark.koitoscrobbler6_1.1.3-R2_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">Koito scrobbler with Settings, MediaRemote scrobbling, Music / RealMusic / Skeufin toggles, and auto <code>/apis/listenbrainz</code>.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="../icons/org.junespark.realmusic.png" alt="RealMusic">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">RealMusic<span class="app-ver">v1.0.5-R2</span></div>
+            <a class="deb-link" href="debs/org.junespark.realmusic_1.0.5-R2_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">Drag-and-drop music player that bypasses iTunes (Wi-Fi Drop &amp; KoitoScrob sync).</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="../icons/org.junespark.skdialer.png" alt="SkDialer">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">SkDialer<span class="app-ver">v1.0.7-R</span></div>
+            <a class="deb-link" href="debs/org.junespark.skdialer_1.0.7-R_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">Standalone SIP/RTP VoIP dialer with an obsidian-emerald, silver &amp; gold UI, Contacts, and Recents.</div>
+        </div>
+      </div>
+      <div class="app">
+        <img src="../icons/org.junespark.skeufin.png" alt="Skeufin">
+        <div class="app-body">
+          <div class="app-top">
+            <div class="app-name">Skeufin<span class="app-ver">v1.2.0-R</span></div>
+            <a class="deb-link" href="debs/org.junespark.skeufin_1.2.0-R_iphoneos-arm64.deb">.deb</a>
+          </div>
+          <div class="app-desc">Pure Objective-C Jellyfin &amp; Navidrome client with offline downloads (Playlists/Albums/Artists + Shuffle), queue manager, transcoding, and Settings Themes.</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
