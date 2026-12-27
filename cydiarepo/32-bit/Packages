@@ -14,14 +14,14 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
 Name: SkeuOrbit
 
 Package: org.junespark.junefind
-Version: 1.0.7
+Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.junefind_1.0.7_iphoneos-arm.deb
-Size: 289442
-MD5sum: eb799509724071019b7575b5bed9b6b5
-SHA1: 58579d213043e298bbfe548fbcafdf8a3027ed12
-SHA256: ee2636ae27e39ea04ae43468e2424d7932018cf3476d323e3018c78f2885cbac
+Filename: debs/org.junespark.junefind_1.0.8_iphoneos-arm.deb
+Size: 320894
+MD5sum: f83b5dd86ab198e3f0c081bedf476b83
+SHA1: 640a9c05b31fe31c0c7d739e06af0fb6f41ce5f3
+SHA256: dadc24ddba9d59d786ab7870ad802778d5a39ca1ba600a1599860420440c0e43
 Section: Applications
 Description: Self-hosted Find My client for iOS 6 (HMAC-SHA256, one-tap junefind:// setup, rounded icon)
 Author: JuneSpark
@@ -29,15 +29,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
 Name: JuneFind
 
 Package: org.junespark.junepass
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: mobilesubstrate
-Filename: debs/org.junespark.junepass_1.2.2_iphoneos-arm.deb
-Size: 257612
-MD5sum: 3d6b4e72b481f30df6a8a8611610cb4b
-SHA1: af0bfc6c09a2af7cfb000ea33e95d4ef85128148
-SHA256: 159859aa692857cf1ec8aec1c4fb7240c978f82d27484d73864f2037ddb6aa13
+Filename: debs/org.junespark.junepass_1.2.3_iphoneos-arm.deb
+Size: 271616
+MD5sum: efbf51bbac987ab2db0b6568a21c4e5c
+SHA1: 6df9c5e8d3882f4680926c1483781f880f9e719f
+SHA256: 921e4caf719df0e46b1d0030c575908a926e5dbd441b4a60da257f87a3e61e56
 Section: Applications
 Description: KeePass (.kdb & .kdbx v3.x) vault app & autofill tweak for iOS 6 (PBKDF2 passcode gate, AES-256, Salsa20, auto-lock)
 Author: JuneSpark
@@ -89,14 +89,14 @@ Author: JuneSpark
 Name: RealMusic
 
 Package: org.junespark.skdialer
-Version: 1.0.7
+Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skdialer_1.0.7_iphoneos-arm.deb
-Size: 306726
-MD5sum: dd9cd7b37b96d48ba2c1f96b49d6e44a
-SHA1: 95ea5bdd193aeff92ce0c3a20aa6cd5af63e7a24
-SHA256: eaaf6e13c5774ad13d5a8f9ad86760c191b83a5b1476419edbc134d10e1799cb
+Filename: debs/org.junespark.skdialer_1.0.8_iphoneos-arm.deb
+Size: 306762
+MD5sum: 372e89ac43823427f9ecc7c127c8a491
+SHA1: a310b6449a6aacf5f21f893c46afb23313f9fd94
+SHA256: 51d81eafcbff2776bee4a22f7eea7c2c2332e0aa4cb434edc73d210f613272c4
 Section: Applications
 Description: Standalone SIP/RTP VoIP dialer with obsidian-emerald, silver & gold UI, Contacts, and Recents
 Author: JuneSpark
