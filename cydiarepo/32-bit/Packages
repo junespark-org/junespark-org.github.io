@@ -104,14 +104,14 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.2.1
+Version: 1.2.2
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.skeufin_1.2.1_iphoneos-arm.deb
-Size: 587712
-MD5sum: e19900692cf6524fc3ef702694ceb129
-SHA1: 24e96d1eaf1b63b86ad9947292ed263ab8e2ae2c
-SHA256: 974bfd0686bb78fe3f1ec286137010a3284969aca8ebc4176735d47199ca7de5
+Filename: debs/org.junespark.skeufin_1.2.2_iphoneos-arm.deb
+Size: 598040
+MD5sum: cbd98015a4421ef25c0af7214047dc4e
+SHA1: 41481a1e59e1851f3e89352dbeeaac5cb23c0965
+SHA256: f0260871d839fbdc4764a4b271101470d0a621ad7b9ae2b8cd4bd73b7bc3474f
 Section: Applications
 Description: Jellyfin & Navidrome client with Search, Music Albums/Tracks/Artists buttons, offline downloads & themes
 Author: JuneSpark
