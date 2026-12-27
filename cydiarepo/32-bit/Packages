@@ -14,14 +14,14 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.bookorbit6.png
 Name: SkeuOrbit
 
 Package: org.junespark.junefind
-Version: 1.0.8
+Version: 1.0.9
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
-Filename: debs/org.junespark.junefind_1.0.8_iphoneos-arm.deb
-Size: 320894
-MD5sum: f83b5dd86ab198e3f0c081bedf476b83
-SHA1: 640a9c05b31fe31c0c7d739e06af0fb6f41ce5f3
-SHA256: dadc24ddba9d59d786ab7870ad802778d5a39ca1ba600a1599860420440c0e43
+Filename: debs/org.junespark.junefind_1.0.9_iphoneos-arm.deb
+Size: 321812
+MD5sum: 3941650040800e130e0adf69031731af
+SHA1: 690fb693349378b225548957a35cc07d0d0646ca
+SHA256: 0e940ff43265c985360375a6a617a0be500a476ed6b349f104943558019d35da
 Section: Applications
 Description: Self-hosted Find My client for iOS 6 (HMAC-SHA256, one-tap junefind:// setup, rounded icon)
 Author: JuneSpark
@@ -29,15 +29,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
 Name: JuneFind
 
 Package: org.junespark.junepass
-Version: 1.2.6
+Version: 1.2.7
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: mobilesubstrate
-Filename: debs/org.junespark.junepass_1.2.6_iphoneos-arm.deb
-Size: 424014
-MD5sum: 7e40957369cbc0dcb95d6c07ff03b4f0
-SHA1: c5007e40935a31d4a7baf1c0049bff64627c73e2
-SHA256: 74441ed4bb4093ad97abec6e4a5c4693a19934f3cf1c5e536d87f8383d453f25
+Filename: debs/org.junespark.junepass_1.2.7_iphoneos-arm.deb
+Size: 424746
+MD5sum: 0aea0835ff9b82c930b0782d44757d49
+SHA1: 9a1aff0f6197bf46d21016001f04ceb3f72558a0
+SHA256: fd481932a529b0c58a05facb9600e35e3c272ddd11ece4d7af630a7af683a091
 Section: Applications
 Description: KeePass (.kdb, .kdbx v3 & v4 Argon2/ChaCha20) vault app, vault manager, & autofill tweak for iOS 6 (PBKDF2 passcode gate, AES-256, ChaCha20, Salsa20, auto-lock)
 Author: JuneSpark
