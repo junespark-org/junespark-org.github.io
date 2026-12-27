@@ -31,15 +31,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.junefind.png
 Name: JuneFind
 
 Package: org.junespark.junepass
-Version: 1.2.3
+Version: 1.2.4
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0), mobilesubstrate
-Filename: debs/org.junespark.junepass_1.2.3_iphoneos-arm.deb
-Size: 192880
-MD5sum: e3e1734500a4474b879fdb7b33c3422c
-SHA1: 02ce89b532749c56aab41a50d0e9761a25154525
-SHA256: 3d84b053011f1db88ac3259ef992ca8a268aa289c6870ef0203170509d466d02
+Filename: debs/org.junespark.junepass_1.2.4_iphoneos-arm.deb
+Size: 206090
+MD5sum: 75492103baa1d2a8fc7da2c1feb19c17
+SHA1: d480ae5f1bf0873623106ef0144d2c1d138ea735
+SHA256: 515ac2b7fc773bfe7ee1050753cfbfd546c67ac70a62b3d84e92c3ab4da98758
 Section: Applications
 Description: KeePass (.kdb, .kdbx v3 & v4 Argon2/ChaCha20) vault app & autofill tweak for iOS 10/15 arm64
 Author: JuneSpark
