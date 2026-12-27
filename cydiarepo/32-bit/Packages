@@ -60,15 +60,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.koitoscrobbler6.png
 Name: KoitoScrob
 
 Package: org.junespark.lazymusicc
-Version: 1.0.3
+Version: 1.0.4
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 6.0), com.chpwn.weeloader
-Filename: debs/org.junespark.lazymusicc_1.0.3_iphoneos-arm.deb
-Size: 43068
-MD5sum: 09cd36627744b99bf019d5a1d600cc10
-SHA1: 17267c31a99a9ff6fc5aad8bb131d77af1c17cc7
-SHA256: 761554afa6aad091252d8e163aa8a77e5e909fbf03ffaccf4ad4a6a8b2627166
+Filename: debs/org.junespark.lazymusicc_1.0.4_iphoneos-arm.deb
+Size: 43178
+MD5sum: a20e968a2502a677188abdbec092e856
+SHA1: d02d5eb869903c16c02dab315e53d4ecb0bfeddb
+SHA256: 1f79c0980f284e1494cc6790b1b19c561582c0e85d798101dfd2cc35e7c60ef5
 Section: Tweaks
 Description: iOS 6 Notification Center widget with Flashlight, Prev, Play/Pause, and Next controls
 Author: JuneSpark
