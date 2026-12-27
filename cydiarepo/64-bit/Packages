@@ -79,15 +79,15 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.realmusic.png
 Name: RealMusic
 
 Package: org.junespark.skdialer
-Version: 1.0.7
+Version: 1.0.8
 Architecture: iphoneos-arm
 Maintainer: JuneSpark
 Depends: firmware (>= 10.0)
-Filename: debs/org.junespark.skdialer_1.0.7_iphoneos-arm.deb
-Size: 226670
-MD5sum: aedd4ca5effa8859d975055f9ce5af59
-SHA1: ffb0d7a3e306cc30faa21825ae2cead84b6ee27c
-SHA256: 8f7e41cb3ed5445c4fa396ef180dd8f7f1c5da37f9d8cb54907b30978f033260
+Filename: debs/org.junespark.skdialer_1.0.8_iphoneos-arm.deb
+Size: 229924
+MD5sum: 21c0f1b2ad9b21a795372256a839db4e
+SHA1: fae0c5d1c68ebf9d197547d9119c05b94a9a1d26
+SHA256: 29e8aa115cbb7d7dee1585363845f68db0b9c051fa8b66d4d6c587ea655c1c3e
 Section: Applications
 Description: Elegant SIP VoIP dialer for iOS 10/15 arm64
 Author: JuneSpark
