@@ -95,17 +95,17 @@ Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
 Name: SkDialer
 
 Package: org.junespark.skeufin
-Version: 1.2.4-R
+Version: 1.2.5-R
 Architecture: iphoneos-arm64
 Maintainer: JuneSpark
 Depends: firmware (>= 15.0)
-Filename: debs/org.junespark.skeufin_1.2.4-R_iphoneos-arm64.deb
-Size: 427642
-MD5sum: 6771119c6c58e9fae2fae76d27a70ca9
-SHA1: b8bfdd8c4ff38dea007b5a20f03de26c14f2940f
-SHA256: 466a57fafc545a83a5bda649ae9957c724a1c6e58f5985b9348370603c513f97
+Filename: debs/org.junespark.skeufin_1.2.5-R_iphoneos-arm64.deb
+Size: 429032
+MD5sum: 81ade9b15f51c1f1bdb15b4d5e4dc6ad
+SHA1: 30aefa02a3f8471349cd728a80911446c09db415
+SHA256: 364eda3c99ae01d7eb0bf089a55fb2d3e746370f75a74a3d8dbf214ccb0c63a9
 Section: Applications
-Description: Pure Objective-C Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64) with 5-tab RealMusic-style UI, full color themes, manual library sync, downloads, and KoitoScrob
+Description: Pure Objective-C Jellyfin & Navidrome client for rootless iOS 15+ (Dopamine /var/jb, arm64) with 5-tab RealMusic-style UI, full color themes, album cover fallback, manual library sync, downloads, and KoitoScrob
 Author: JuneSpark
 Icon: http://junespark.org/cydiarepo/icons/org.junespark.skeufin.png
 Name: Skeufin

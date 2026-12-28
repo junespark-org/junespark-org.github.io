@@ -6,16 +6,16 @@ Codename: junespark32
 Architectures: iphoneos-arm
 Components: main
 Description: JuneSpark 32-bit (armv7/armv7s) Cydia Repository for iOS 6
-Date: Mon, 28 Dec 2026 00:07:26 +0000
+Date: Mon, 28 Dec 2026 04:34:37 +0000
 MD5Sum:
- f1cd0a588faa8984d6ca727d3277ca66             5151 Packages
- c7dac7b4303f91951a892839a3fd8ba4             2174 Packages.bz2
- 9187dfcf2abbe38a20d0c185868ea224             2086 Packages.gz
+ 3a32b6a9e8c8ada3a4a42858983a6ace             5173 Packages
+ 2e1629f7c128589283188b1caafe12f5             2192 Packages.bz2
+ b7fac6a5b83223b9747332497d819a86             2098 Packages.gz
 SHA1:
- b9971594ba6f905bd1620bd917fec2a7d20037f7             5151 Packages
- 80c70e4c4008ccf98a021a6c146f99bcbfa59580             2174 Packages.bz2
- 69fd91e0abdb9e732ed7e32237d395de95100672             2086 Packages.gz
+ ee0402cc8eac7c212168d54344085af877fa26f8             5173 Packages
+ 8024292891ac92cb9fe463fb4fb3fe41223e049d             2192 Packages.bz2
+ 568eda999b6309815cc1d6be96ced05e9c160d42             2098 Packages.gz
 SHA256:
- f85877674a5c0d93897a0f615f74c8b6bf296aa7f75b5e57fea0952d970ce996             5151 Packages
- 5d99b36ba96cc2a1b541d561cf382bb0c2733faa0c5f67bb360cdb8349624542             2174 Packages.bz2
- 4c2256cfa1c2cb48e9565f6fa915a2dde8fde21fb5f94af50ac84c65a6f01aef             2086 Packages.gz
+ f0015e7b8533ac4a83c48a25650efeefd7f0f865fe0aac63e59f6ab71f8305a5             5173 Packages
+ c3aa8a1f138f8a86d8a735d2e528f52500c574c99aefef32c3a941d09044d844             2192 Packages.bz2
+ 133af3be231864fef1dd3ce2ce9705d08dcb2ff18fd5129b997c142b4b1517e1             2098 Packages.gz
