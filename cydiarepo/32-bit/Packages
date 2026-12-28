@@ -89,19 +89,18 @@ Author: JuneSpark
 Name: RealMusic
 
 Package: org.junespark.skdialer
-Version: 1.0.10
+Version: 1.0.11
 Architecture: iphoneos-arm
-Maintainer: JuneSpark
-Filename: debs/org.junespark.skdialer_1.0.10_iphoneos-arm.deb
-Size: 332124
-MD5sum: a1e4cdf3cded2a94b93c9464da61bdf4
-SHA1: c44ad457a46e99ed84f7da3ce0c0631f41896b0d
-SHA256: 38b1d32f5982ff43ef9a0ea64aa0823d7cba5cd81b16c91b5ad8cbf6dd737b1e
-Section: Applications
-Description: Standalone SIP/RTP VoIP dialer with obsidian-emerald, silver & gold UI, Contacts, Recents, and persistent SIP login auto-save
+Maintainer: JuneSpark <admin@junespark.org>
+Filename: debs/org.junespark.skdialer_1.0.11_iphoneos-arm.deb
+Size: 252650
+MD5sum: 692ef452a282398ccee550c8b5e82060
+SHA1: 204771138780e06392f4ac7b9ec7e6ad16c22dcf
+SHA256: fec1936991d5aa0cf19b11dea70e2be0af42cde5c84f2e02a73f5e586bd23936
+Section: Networking
+Description: Classic skeuomorphic VoIP SIP dialer for iOS 6 (32-bit).
 Author: JuneSpark
-Icon: http://junespark.org/cydiarepo/icons/org.junespark.skdialer.png
-Name: SkDialer
+Name: SkIP
 
 Package: org.junespark.skeufin
 Version: 1.2.5
