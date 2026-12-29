@@ -132,3 +132,18 @@ Description: Fixes SkeuSE iOS 6 CoreData & DataProtection ENOTSUP crashes (VLC, 
 Author: JuneSpark
 Name: SkeuSEAppFix
 
+Package: org.junespark.skeusebatteryfix
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: JuneSpark
+Depends: firmware (>= 6.0), mobilesubstrate
+Filename: debs/org.junespark.skeusebatteryfix_1.0.0_iphoneos-arm.deb
+Size: 27584
+MD5sum: d79355ba9b6b4309849acf749cc100e5
+SHA1: cc1b5f15e0f3062171f0951399323f8a19b941bb
+SHA256: f1f7f3a5e705aabb8c4867162badfdd70fd806f5d22f0eedda3d4cc57a7ef2c6
+Section: Tweaks
+Description: Fixes the 10x battery capacity scaling bug on iOS 6 SkeuSE by using real AppleRawCurrentCapacity / AppleRawMaxCapacity gas-gauge values
+Author: JuneSpark
+Name: SkeuSEBatteryFix
+
